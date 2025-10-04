@@ -123,7 +123,7 @@ Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en ol gebruiken i
 ....
 
 
-# Breakpoints & Media queries - 1/10/25 
+# Breakpoints & Media queries - 01/10/25 
 
 **Beschrijf 3 eigenschappen van leesbare tekst**
 
@@ -135,21 +135,21 @@ Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en ol gebruiken i
 
 .......
 
-# Code/Revieuw media queries - 3/10/25 
+# Code/Revieuw media queries - 03/10/25 
 
 **Wat heb je geleerd van de code van iemand anders? Benoem drie geleerde lessen die je meeneemt in je eigen project**
 
-1. .....
+1. ....
 2. .....
-3. .....
+3. CSS niet in een style in HTML, maar een eigen CSS style
 
 *Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?**
 
-.....
+Ik heb goede feedback ontvangen en ik ga maandag verder met lengte van de regels. Op mobiele versie is mijn aanral regels 3-7 en de optimale lengte regels is 10-12, dus daar kan ik maandag naar kijken.
 
 **Je hebt zelf ook feedback gegeven. Had de ander hier wat aan? Wat zou je de volgende keer anders kunnen doen?**
 
-......
+Ja de andere kreeg meer overzichtelijkheid in zijn CSS.
 
 **Vraag een tip aan je mentor waar je je de komende periode in kan verdiepen**
 
