@@ -151,7 +151,7 @@ Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en ol gebruiken i
 
 ......
 
-*Vraag een tip aan je mentor waar je je de komende periode in kan verdiepen**
+**Vraag een tip aan je mentor waar je je de komende periode in kan verdiepen**
 
 ......
 
