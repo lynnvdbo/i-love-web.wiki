@@ -127,12 +127,35 @@ Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en ol gebruiken i
 
 **Beschrijf 3 eigenschappen van leesbare tekst**
 
-1. ...
-2. ...
-3. ...
-
+1. Tekst is minimaal 16px groot
+2. De regelafstand van langere teksten is 1.4 (140%)
+3. De optimale lengte van de regels is 10–12 woorden
 
 **Welke stappen moet je nemen om Mobile First te (gaan) werken en hoe je dit aan je code kunt zien.**
+
+.......
+
+# Code/Revieuw media queries - 3/10/25 
+
+**Wat heb je geleerd van de code van iemand anders? Benoem drie geleerde lessen die je meeneemt in je eigen project**
+
+1. .....
+2. .....
+3. .....
+
+*Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?**
+
+.....
+
+**Je hebt zelf ook feedback gegeven. Had de ander hier wat aan? Wat zou je de volgende keer anders kunnen doen?**
+
+......
+
+*Vraag een tip aan je mentor waar je je de komende periode in kan verdiepen**
+
+......
+
+
 
 
  
