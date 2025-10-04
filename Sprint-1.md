@@ -143,7 +143,7 @@ Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en ol gebruiken i
 2. .....
 3. CSS niet in een style in HTML, maar een eigen CSS style
 
-*Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?**
+**Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?**
 
 Ik heb goede feedback ontvangen en ik ga maandag verder met lengte van de regels. Op mobiele versie is mijn aanral regels 3-7 en de optimale lengte regels is 10-12, dus daar kan ik maandag naar kijken.
 
