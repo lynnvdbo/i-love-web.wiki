@@ -135,7 +135,7 @@ Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en ol gebruiken i
 
 .......
 
-# Code/Revieuw media queries - 03/10/25 
+# Code/Review media queries - 03/10/25 
 
 **Wat heb je geleerd van de code van iemand anders? Benoem drie geleerde lessen die je meeneemt in je eigen project**
 
