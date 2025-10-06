@@ -155,7 +155,21 @@ Ja de andere kreeg meer overzichtelijkheid in zijn CSS.
 
 ......
 
+# Code conveties - 06/10/25
 
+**Beschrijf de 3 code conventies van vandaag in je Learning Journal en link naar voorbeelden van hoe jij ze toepast**
+
+.....
+
+**Schrijf nog 2 ideeen op waarmee je de leesbaarheid van je HTML en CSS zou kunnen verbeteren**
+
+1. ....
+2. ....
+
+
+**Beschrijf wat refactoren van je code inhoudt en wat dat te maken heeft met code conveties**
+
+....
 
 
  
