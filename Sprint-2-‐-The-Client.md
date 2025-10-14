@@ -96,3 +96,14 @@ Ja de andere kreeg meer overzichtelijkheid in zijn CSS.
 
 ....
 
+# Wrap-up - 08/10/25
+
+**Wat vond je van de feedback die je hebt ontvangen van de mentor? Welke feedback ga je verwerken voor de sprint review?**
+
+....
+
+
+**Wat is jouw belangrijkste vraag voor de opdrachtgever die je wil stellen tijden de sprint review?**
+
+.....
+
