@@ -1,4 +1,4 @@
-# WCag Audit - 13/10/25
+# WCAG Audit - 13/10/25
 
 **Schrijf op voor wie toegankelijjkheid belangrijk is**
 
