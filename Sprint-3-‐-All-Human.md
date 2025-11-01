@@ -30,7 +30,7 @@ Geel - #FFEC01
 
 **Welke kleuren combinatie werkt minder goed? Maak hiervan een voorbeeld in je Learning Journal**
 
----
+....
 
 **Welke kleuren combinatie werkt minder goed? Maak hiervan een voorbeeld in je Learning Journal**
 Aan welke WCAG level denk jij te gaan houden?
@@ -38,19 +38,22 @@ A, AA, AAA? Waarom?
 
 Denk allemaal? Zodat iedereen als gebruiker er wat aan heeft.
 
-# Colortest - 29/10/25
+# WRAP UP - 29/10/25
 
 **Schrijf 1 ding dat je anders gaat gaat aanpakken tijden de komende Sprint Review**
 
-Er voor zorgen dat vershillende tabbladen open staan en dan met de verschillende devices, zodat je makkelijk en snel kan schakelen naar mobiel en tablad bijvoorbeeld.
+1. Er voor zorgen dat verschillende tabbladen open staan en dan met de verschillende devices, zodat je makkelijk en snel kan schakelen naar mobiel en tablad bijvoorbeeld.
 
-**Schrijf 1 ding dat je anders gaat gaat aanpakken tijden de komende Sprint Review**
+**Schrijf 2 verbeteringen die je in je ReadMe hebt gemaakt sinds de vorige keer** 
 
+1. 
+2.
 
+**Schrijf 3 dingen waar je feedback op wil van de opdrachtgever tijden de Sprint Reviw verbeteringen die je in je ReadMe hebt gemaakt sinds de vorige keer**
 
-
-
-
+1. De kleurencominatie
+2. Logo slider
+3. Inleiding tekst
 
 
 
