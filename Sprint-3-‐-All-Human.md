@@ -19,6 +19,39 @@ Voor woensdag moet ik deel 2 en 3 van de deeltaak nog afmaken. Dat is een handma
 
 De twee delen van de opdracht
 
+# Colortest - 27/10/25
+**Geef een voorbeeld van een kleurencombinatie met een goed contrast**
+
+Paars- #73298D
+Geel - #FFEC01
+
+<img width="280" height="370" alt="Scherm­afbeelding 2025-11-01 om 23 58 57" src="https://github.com/user-attachments/assets/93ce6230-7439-45b9-a9a7-ad4f721bbfe8" />
+<img width="280" height="370" alt="Scherm­afbeelding 2025-11-01 om 23 59 14" src="https://github.com/user-attachments/assets/52a93b60-2887-4c5c-8acb-f2f2797aee7e" />
+
+**Welke kleuren combinatie werkt minder goed? Maak hiervan een voorbeeld in je Learning Journal**
+
+---
+
+**Welke kleuren combinatie werkt minder goed? Maak hiervan een voorbeeld in je Learning Journal**
+Aan welke WCAG level denk jij te gaan houden?
+A, AA, AAA? Waarom?
+
+Denk allemaal? Zodat iedereen als gebruiker er wat aan heeft.
+
+# Colortest - 29/10/25
+
+**Schrijf 1 ding dat je anders gaat gaat aanpakken tijden de komende Sprint Review**
+
+Er voor zorgen dat vershillende tabbladen open staan en dan met de verschillende devices, zodat je makkelijk en snel kan schakelen naar mobiel en tablad bijvoorbeeld.
+
+**Schrijf 1 ding dat je anders gaat gaat aanpakken tijden de komende Sprint Review**
+
+
+
+
+
+
+
 
 
 
