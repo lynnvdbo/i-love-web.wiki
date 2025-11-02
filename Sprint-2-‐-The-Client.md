@@ -58,6 +58,7 @@ Flex, Grid
 **Welke stappen moet je nemen om Mobile First te (gaan) werken en hoe je dit aan je code kunt zien.**
 
 Door media queries toe te passen en dan een min-width te geven van het tablad formaat en een voor desktop.
+http://127.0.0.1:5501/mediaquery.html
 
 # Code/Review media queries - 03/10/25 
 
