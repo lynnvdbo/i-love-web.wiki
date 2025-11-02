@@ -1,4 +1,4 @@
-# Tolga Doganar 12-9-25
+# Tolga Doganar 12-09-25
 Tolga Doganer is een frontend developer bij Funda en ex-student van FDND.
 Dit is een linkje die in zijn presentatie voorkwam met verschillende animatietools.
 https://gsap.com/
