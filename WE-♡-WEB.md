@@ -8,7 +8,7 @@ Martijn Nieuwenhuizen zijn doel was om lekker nerderig te zijn en te experimente
 Dit is een linkje van zijn website waar hij zijn projecten neerzet.
 https://martijnnieuwenhuizen.nl/
 
-Daarnaast had hij uitgelegd hoe je met en opdrachtgever werkt.
+Daarnaast had hij het over de verschillende fases die hij heeft bij het bedrijf waar hij werkt.
 
 **Discover & Strategie**
 - Onderzoek en voorstel
