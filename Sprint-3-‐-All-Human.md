@@ -30,11 +30,17 @@ Geel - #FFEC01
 
 **Welke kleuren combinatie werkt minder goed? Maak hiervan een voorbeeld in je Learning Journal**
 
-....
+Oranje- #E87C18
+Rood - #DD2217
 
-**Welke kleuren combinatie werkt minder goed? Maak hiervan een voorbeeld in je Learning Journal**
-Aan welke WCAG level denk jij te gaan houden?
-A, AA, AAA? Waarom?
+http://127.0.0.1:5501/kleuren-contrast.html
+
+<img width="280" height="370" alt="Scherm­afbeelding 2025-11-02 om 21 08 56" src="https://github.com/user-attachments/assets/41bc2524-9c91-4168-8aef-7e2d9f402d61" />
+<img width="280" height="370" alt="Scherm­afbeelding 2025-11-02 om 21 08 21" src="https://github.com/user-attachments/assets/08f7b898-f60c-46ba-b9e6-dd1be12b4b08" />
+
+
+**Aan welke WCAG level denk jij te gaan houden?**
+**A, AA, AAA? Waarom?**
 
 Denk allemaal? Zodat iedereen als gebruiker er wat aan heeft.
 
