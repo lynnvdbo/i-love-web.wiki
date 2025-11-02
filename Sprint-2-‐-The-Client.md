@@ -31,7 +31,7 @@ Benoem drie geleerd lessen die je meeneemt in je eigen project**
 
 **Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?**
 
-Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en <ol> gebruiken in plaats van <br>.
+Ik vond de feedback erg fijn en goed, Maandag ga ik verder met en ol gebruiken in plaats van br.
 
 # Flexbox - 29/09/25 
 
@@ -60,6 +60,9 @@ Flex, Grid
 Door media queries toe te passen en dan een min-width te geven van het tablad formaat en een voor desktop.
 
 # Code/Review media queries - 03/10/25 
+
+
+# The client - 22/09/25 
 
 **Wat heb je geleerd van de code van iemand anders? Benoem drie geleerde lessen die je meeneemt in je eigen project**
 
