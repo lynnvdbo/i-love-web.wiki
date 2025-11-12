@@ -1,13 +1,15 @@
 # Stylguide 10-11-25
 
 Schrijf 3 dingen op die je vandaag hebt geleerd
-1. ...
-2. ...
-3. ...
+1. Wat een Interface inventory is
+2. Hoe en wat een gezamelijke huisstijl is en hoe je er een maakt
+3. Weet een nieuwe sidemap maken
 
 Voeg links toe aan je Learning Journal met interessante voorbeelden en bronnen uit de slides en workshops
 
-....
+[....](https://bradfrost.com/blog/post/interface-inventory/)
+
+https://www.figma.com/resource-library/what-is-a-style-guide/
 
 Check de memes in het sprint 4 kanaal en voeg de leukste toe aan je Learning Journal
 
@@ -19,7 +21,7 @@ Check de memes in het sprint 4 kanaal en voeg de leukste toe aan je Learning Jou
 # Stylesheet 13-11-25
 
 Schrijf 3 dingen op die je vandaag geleerd hebt over CSS
-1. Gezamelijk een stylesheet maken
+1. Gezamelijke CSS schrijven van de stylguide in de stylesheet
 2. De gezamelijke stylesheet in je eigen reposetory toevoegen
 3. Custom propeties
 
@@ -27,7 +29,7 @@ Voeg links toe aan je Learning Journal met interessante voorbeelden en bronnen u
 
 https://css-tricks.com/a-complete-guide-to-custom-properties/
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/stylesheet.md)
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/stylesheet.md
 
 
 
