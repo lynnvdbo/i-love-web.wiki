@@ -7,7 +7,7 @@ Schrijf 3 dingen op die je vandaag hebt geleerd
 
 Voeg links toe aan je Learning Journal met interessante voorbeelden en bronnen uit de slides en workshops
 
-[....](https://bradfrost.com/blog/post/interface-inventory/)
+https://bradfrost.com/blog/post/interface-inventory/
 
 https://www.figma.com/resource-library/what-is-a-style-guide/
 
