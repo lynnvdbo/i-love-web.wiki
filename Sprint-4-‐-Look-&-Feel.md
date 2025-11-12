@@ -31,9 +31,9 @@ https://css-tricks.com/a-complete-guide-to-custom-properties/
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/stylesheet.md
 
-
-
 Scrijf op in welke nieuwe CSS feature jij de komende tijd wil gaan verdiepen
 
 Custom propeties
+
+# Code/Design review 15-11-25
 
