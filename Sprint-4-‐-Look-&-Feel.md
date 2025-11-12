@@ -19,17 +19,19 @@ Check de memes in het sprint 4 kanaal en voeg de leukste toe aan je Learning Jou
 # Stylesheet 13-11-25
 
 Schrijf 3 dingen op die je vandaag geleerd hebt over CSS
-1. ...
-2. ...
-3. ...
+1. Gezamelijk een stylesheet maken
+2. De gezamelijke stylesheet in je eigen reposetory toevoegen
+3. Custom propeties
 
 Voeg links toe aan je Learning Journal met interessante voorbeelden en bronnen uit de slides, workshops en CSS quiz
 
-....
+https://css-tricks.com/a-complete-guide-to-custom-properties/
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/stylesheet.md)
+
 
 
 Scrijf op in welke nieuwe CSS feature jij de komende tijd wil gaan verdiepen
 
-....
-
+Custom propeties
 
