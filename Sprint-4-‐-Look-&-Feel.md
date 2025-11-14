@@ -37,13 +37,16 @@ Custom propeties
 
 # Code/Design review Styleguide 14-11-25
 
-Welke feedback heb je gegeven aan een ander team?
+**Welke feedback heb je gegeven aan een ander team?**
+
 Dat ze font-sizes in hun root kunnen zetten en dat de fontface en univarsal boven in de code horen te staan.
 
-Wat heb je gezien bij een ander team wat in de gezamelijke styleguide opgenomen gaat worden?
+**Wat heb je gezien bij een ander team wat in de gezamelijke styleguide opgenomen gaat worden?**
+
 Dat ze de kleuren in HSL hebben verwerkt en erbij gezet. Dit hebben wij nu ook toegepast, want eerst hadden hij hex.
 
-Je hebt (als het goed is) issues assigned gekregen; wanneer ga je deze issues verwerken?
+**Je hebt (als het goed is) issues assigned gekregen; wanneer ga je deze issues verwerken?**
+
 Ik ga deze issue in het weekend of maandag verwerken.
 
 
