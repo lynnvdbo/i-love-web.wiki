@@ -70,7 +70,7 @@ Als je een eigen gedownloadde font wilt toevoegen kan dat met fontface
 
 6. Absolute length units, Font-relative length units, viewport realtive untis
 
-## Hoe ga je het onderdeel over "Hoe leze we?' toepassen op je opdracht? Lees even terug en maak zo nodig issues
+**Hoe ga je het onderdeel over "Hoe leze we?' toepassen op je opdracht? Lees even terug en maak zo nodig issues**
 
 
 
