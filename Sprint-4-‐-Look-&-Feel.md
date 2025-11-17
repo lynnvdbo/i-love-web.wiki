@@ -49,6 +49,12 @@ Dat ze de kleuren in HSL hebben verwerkt en erbij gezet. Dit hebben wij nu ook t
 
 Ik ga deze issue in het weekend of maandag verwerken.
 
+# Typografie en leesbaarheid 17-11-25
+
+**Veel geleerd vandaag?**
+
+
+
 
 
 
