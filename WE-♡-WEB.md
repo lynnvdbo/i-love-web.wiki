@@ -21,6 +21,7 @@ Daarnaast had hij het over de verschillende fases die hij heeft bij het bedrijf 
 
 
 # Vasillis van Gemert 17-10-25
+
 Vasillis van Gemert gaf een presentatie over Inclusive Design. Het ging over het ontwerpen op een manier die voor iedereen werkt. Maakt niet uit wat voor leeftijd, afkomst, taal, gender, beperking of ervaring iemand heeft. Het doel is dat zo veel mogelijk mensen een product, dienst of omgeving kunnen gebruiken en begrijpen, zonder dat iemand wordt buitengesloten.
 
 Daarbij benoemde hij wat punten:
@@ -33,3 +34,84 @@ Daarbij benoemde hij wat punten:
 2. Ignore Conventies
 3. Prioritisie Identy
 4. Add Nonsese
+
+# Trystian Offerman 21-11-25
+
+Desgin System - Decathlon
+
+Staff engineer bij decathlon
+actief in 79 landen
+vooral gericht op e-commerce en data
+
+upperfunnnel alles tot de checkout
+-homepage
+search
+listpage
+productpagina
+
+
+lower funnel als je betaalt inloggen
+- basket
+- checkout
+- login
+after sales
+account buying
+
+**What about the team upper**
+navigation team product page inspire price promo cms team
+recommendations product api catalog search and ranking seo adn more
+
+**Product page team**
+
+engineering manager product manager
+
+designer 2x contente design ux design
+
+fronted engineers 6x
+
+fronted stack upper 
+NEXT.js. - next is a react framework fot building full stack weg applications
+React
+TS
+The stack (FE)
+
+backhand 
+NODE
+JS
+
+alles zit in een repository
+a deploy ever day to all countries
+
+
+**what about design system**
+
+is een centrale plaats waar je design voor bedrijf regelt en waar je code standaard weglegd voor constantie
+ 
+
+hun design system 
+Vitamin Play
+
+experience to move people trougth the wonder of psort enable by vitamine play - slogan
+
+
+color
+typography
+spacing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
