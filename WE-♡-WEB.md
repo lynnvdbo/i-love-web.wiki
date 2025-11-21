@@ -161,8 +161,22 @@ accordian
 ....
 
 
+Make sure your components are:
+* composable
+* flexible
+* accesssible
+* themed
+* wel documented
+* consistent
+* stable and predictable
 
-
+What should not be in design system
+* page-specific or flow specific UIs
+* complete pages
+* higly coupled to backend/domain logic
+* one offs
+* experiments
+* things which are specific to one product
 
 
 
