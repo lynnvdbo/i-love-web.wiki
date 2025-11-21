@@ -121,44 +121,35 @@ design tokens
 foundations
 * website
 * apps
-* - email
-* - in store
+* email
+* in store
 
 waarom naar design system gegaan
-- consistency
- consistencyand coheisve experience across our product and
-
-- Efficiency
-
--Scalability
+* consistency
+consistencyand coheisve experience across our product and
+* efficiency
+* scalability
 easy to scale design adn developmente without sacrificing quality
-
--inmproved collaboratioin
+* inmproved collaboratioin
 better collab between design and devel
-
-- Quality
+* quality
 enhancing quality of the user interfaces, by using establishe design best practis
+* accessibility
+* onboarding adn training
 
-- Accessibility
+tip niet meerdere dan 1 frameworks gebruiken 
 
-- Onboarding adn training
-
-tip niet meerdere frameworks gebruiken 
-
-
-
-
-fronted library
-**foundation**
-color
-assets
-icon
-typo
-border
-**componenten**
-button 
-accordian
-....
+Fronted library
+foundation
+* color
+* assets
+* icon
+* typo
+* border
+componenten
+* button 
+* accordian
+* ...
 
 
 Make sure your components are:
@@ -177,6 +168,12 @@ What should not be in design system
 * one offs
 * experiments
 * things which are specific to one product
+
+How is it organized?
+architecture
+
+
+
 
 
 
