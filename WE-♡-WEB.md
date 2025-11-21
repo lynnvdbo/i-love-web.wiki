@@ -102,6 +102,70 @@ spacing
 
 
 
+design token voorbeelden
+
+#3643ba
+
+cobait-500
+
+--vp-semantic-color-content-brand
+
+
+design and engineering speak the same language
+
+
+
+
+design tokens
+- 
+foundations
+* website
+* apps
+* - email
+* - in store
+
+waarom naar design system gegaan
+- consistency
+ consistencyand coheisve experience across our product and
+
+- Efficiency
+
+-Scalability
+easy to scale design adn developmente without sacrificing quality
+
+-inmproved collaboratioin
+better collab between design and devel
+
+- Quality
+enhancing quality of the user interfaces, by using establishe design best practis
+
+- Accessibility
+
+- Onboarding adn training
+
+tip niet meerdere frameworks gebruiken 
+
+
+
+
+fronted library
+**foundation**
+color
+assets
+icon
+typo
+border
+**componenten**
+button 
+accordian
+....
+
+
+
+
+
+
+
 
 
 
