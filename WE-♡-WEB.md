@@ -91,7 +91,7 @@ is een centrale plaats waar je design voor bedrijf regelt en waar je code standa
 hun design system 
 Vitamin Play
 
-experience to move people trougth the wonder of psort enable by vitamine play - slogan
+slogan - experience to move people trougth the wonder of psort enable by vitamine play
 
 
 color
@@ -101,19 +101,13 @@ spacing
 
 
 
-
 design token voorbeelden
-
-#3643ba
-
-cobait-500
-
---vp-semantic-color-content-brand
+* #3643ba
+* cobait-500
+* --vp-semantic-color-content-brand
 
 
 design and engineering speak the same language
-
-
 
 
 design tokens
@@ -137,7 +131,7 @@ enhancing quality of the user interfaces, by using establishe design best practi
 * accessibility
 * onboarding adn training
 
-tip niet meerdere dan 1 frameworks gebruiken 
+TIP niet meerdere dan 1 frameworks gebruiken 
 
 Fronted library
 foundation
@@ -150,7 +144,6 @@ componenten
 * button 
 * accordian
 * ...
-
 
 Make sure your components are:
 * composable
@@ -171,17 +164,6 @@ What should not be in design system
 
 How is it organized?
 architecture
-
-
-
-
-
-
-
-
-
-
-
 
 
 
