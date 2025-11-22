@@ -72,6 +72,17 @@ Als je een eigen gedownloadde font wilt toevoegen kan dat met fontface
 
 **Hoe ga je het onderdeel over "Hoe leze we?' toepassen op je opdracht? Lees even terug en maak zo nodig issues**
 
+# Form & States 19-11-25
+
+
+**Hoe ga je het onderdeel over "Hoe leze we?' toepassen op je opdracht? Lees even terug en maak zo nodig issues**
+
+Beantwoord deze vragen over formulieren in je Learning Journal
+
+
+
+
+
 
 
 
