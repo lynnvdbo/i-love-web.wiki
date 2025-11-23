@@ -78,10 +78,22 @@ Als je een eigen gedownloadde font wilt toevoegen kan dat met fontface
 
 Maak een HTML file in je learning journal, noem het "form-types-and-attributes.html". voeg de vragen met de antwoorden toe. Maak per vraag een demo'tje om het te onderzoeken en te laten zien. Test bijvoorbeeld hoe het wel goed is en wat er gebeurt als je iets niet doet.
 
-* Waarom heeft elk _input_ een label nodig?
-* Wat doe je met de _attributen type, autocomplete, inputmode en enterkeyhint?_
+**Waarom heeft elk _input_ een label nodig?**
+  
+Elk invoerveld heeft een label nodig voor toegankelijkheid, bruikbaarheid en duidelijkheid
+
+**Wat doe je met de _attributen type, autocomplete, inputmode en enterkeyhint?_**
+
 * Wat doen _fieldsets_ en _legends_ in een formulier?
-* Wat doen _required, maxlength, min, max, step?_
+
+**Wat doen _required, , min, max, step?_**
+
+Required zorgt ervoor dat het een verplicht veld is die je moet invullen. Zodra iemand het niet invult kan diegen het formulier niet verzenden.
+
+Maxlength houdt in dat diegene die het formulier wilt invullen een max aan woorden kan typen, dus als je maxlength 30 zegt kunnen er niet meer dan 30 woorden ingevuld worden.
+
+Min, Max step ....
+
 * Welke _input pseudo-classes_ ken je nog niet? Maak met allemaal een demo'tje
 
 Voeg de DoD "Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt" toe aan Portflow.
@@ -90,19 +102,21 @@ Voeg de DoD "Je hebt een formulier met verschillende formulier elementen ontworp
 
 Beantwoord deze vragen over de Code/Design Review in je learning journal.
 
-- Maak je genoeg gebruik van de gezamelijke stylesheet?
+**Maak je genoeg gebruik van de gezamelijke stylesheet?**
 
 Ja ik maak genoeg gebruik van de gezamelijke stylesheet. Ik kan alleen voor de kleuren wit en zwart nog wel de custom propeties toevoegen.
 
-- Benoem twee voorbeelden hoe je gebruik maakt van de cascade?
+**Benoem twee voorbeelden hoe je gebruik maakt van de cascade?**
 
-- Schrijf custom propeties op die je gebruikt in je eigen repo van de gezamelijke stylsheet.
+De "cascade" is het principe dat bepaalt welke CSS-regel uiteindelijk wordt toegepast op een webpagina-element.
+
+**Schrijf custom propeties op die je gebruikt in je eigen repo van de gezamelijke stylsheet.**
 
 1. var(--primary-color)
 2. var(--font-size-xs)
 3. var(--font-family)
 
-- Heb je door de code/design review verbterpunten gevonden voor de gezamelijke stylsheet? Welke issues zijn er op de gezamelijke repo ingeschoten (op basis van jouw werk)?
+**Heb je door de code/design review verbeterpunten gevonden voor de gezamelijke stylesheet? Welke issues zijn er op de gezamelijke repo ingeschoten (op basis van jouw werk)?*
 
 Voeg de Dod "Je maakt gebruik van de gedeelde stylsheet, de CSS cascade specificity en custom propeties" toe aan Portflow.
 
