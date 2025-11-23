@@ -55,7 +55,7 @@ Ik ga deze issue in het weekend of maandag verwerken.
 
 **Deze begrippen zijn langsgekomen, ken je ze nu? Leg ze uit**
 
-1.Basisregels voor goede leesbare teksten
+1. Basisregels voor goede leesbare teksten
 Font size min 16px
 Lijn hoogte 1.4
 
@@ -87,6 +87,26 @@ Maak een HTML file in je learning journal, noem het "form-types-and-attributes.h
 Voeg de DoD "Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt" toe aan Portflow.
 
 # Code/Design Review 21-11-25
+
+Beantwoord deze vragen over de Code/Design Review in je learning journal.
+
+- Maak je genoeg gebruik van de gezamelijke stylesheet?
+
+Ja ik maak genoeg gebruik van de gezamelijke stylesheet. Ik kan alleen voor de kleuren wit en zwart nog wel de custom propeties toevoegen.
+
+- Benoem twee voorbeelden hoe je gebruik maakt van de cascade?
+
+- Schrijf custom propeties op die je gebruikt in je eigen repo van de gezamelijke stylsheet.
+
+1. var(--primary-color)
+2. var(--font-size-xs)
+3. var(--font-family)
+
+- Heb je door de code/design review verbterpunten gevonden voor de gezamelijke stylsheet? Welke issues zijn er op de gezamelijke repo ingeschoten (op basis van jouw werk)?
+
+Voeg de Dod "Je maakt gebruik van de gedeelde stylsheet, de CSS cascade specificity en custom propeties" toe aan Portflow.
+
+# ..... 23-11-25
 
 
 
