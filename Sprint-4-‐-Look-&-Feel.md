@@ -74,10 +74,27 @@ Als je een eigen gedownloadde font wilt toevoegen kan dat met fontface
 
 # Form & States 19-11-25
 
+**Beantwoord deze vragen over formulieren in je Learning Journal**
 
-**Hoe ga je het onderdeel over "Hoe leze we?' toepassen op je opdracht? Lees even terug en maak zo nodig issues**
+Maak een HTML file in je learning journal, noem het "form-types-and-attributes.html". voeg de vragen met de antwoorden toe. Maak per vraag een demo'tje om het te onderzoeken en te laten zien. Test bijvoorbeeld hoe het wel goed is en wat er gebeurt als je iets niet doet.
 
-Beantwoord deze vragen over formulieren in je Learning Journal
+* Waarom heeft elk _input_ een label nodig?
+* Wat doe je met de _attributen type, autocomplete, inputmode en enterkeyhint?_
+* Wat doen _fieldsets_ en _legends_ in een formulier?
+* Wat doen _required, maxlength, min, max, step?_
+* Welke _input pseudo-classes_ ken je nog niet? Maak met allemaal een demo'tje
+
+Voeg de DoD "Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt" toe aan Portflow.
+
+# Code/Design Review 21-11-25
+
+
+
+
+
+
+
+
 
 
 
