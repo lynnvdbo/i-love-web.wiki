@@ -120,7 +120,9 @@ De "cascade" is het principe dat bepaalt welke CSS-regel uiteindelijk wordt toeg
 
 Voeg de Dod "Je maakt gebruik van de gedeelde stylsheet, de CSS cascade specificity en custom propeties" toe aan Portflow.
 
-# ..... 23-11-25
+# Layout & Competities 23-11-25
+
+Bewaar de verschillende bronnen uit de workshop in je learning journal, noteer per bron waaar he
 
 
 
