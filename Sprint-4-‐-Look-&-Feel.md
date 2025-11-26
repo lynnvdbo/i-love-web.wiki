@@ -122,7 +122,17 @@ Voeg de Dod "Je maakt gebruik van de gedeelde stylsheet, de CSS cascade specific
 
 # Layout & Competities 23-11-25
 
-Bewaar de verschillende bronnen uit de workshop in je learning journal, noteer per bron waaar he
+Bewaar de verschillende bronnen uit de workshop in je learning journal, noteer per bron waar het over gaat en link naar de voorbeelden die je hebt gemaakt of gaat maken.
+
+Noem 2 dingen die je nog wil leren
+
+Geef 1 iemand een compliment
+
+Voeg je DoD "Je hebt aantoonbaar gebruik gemaakt van Gestalt principes voor de layout compositie" toe aan je Portflow. Link bijvoorbeeld naar de issues die je hiervoor hebt aangemaakt.
+
+# Wrap Up 26-11-25
+
+1 minutes paper in je learning
 
 
 
