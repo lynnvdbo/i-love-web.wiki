@@ -124,6 +124,30 @@ Voeg de Dod "Je maakt gebruik van de gedeelde stylsheet, de CSS cascade specific
 
 Bewaar de verschillende bronnen uit de workshop in je learning journal, noteer per bron waar het over gaat en link naar de voorbeelden die je hebt gemaakt of gaat maken.
 
+De linkjes gaan over de verschillende gestaltes
+
+1. Law of Common Region: Elements tend to be perceived into groups if they are sharing an area with a clearly defined boundary.
+
+https://lawsofux.com/law-of-proximity/
+
+[[Proximity Principle in Visual Design, by Aurora Harley](https://www.nngroup.com/articles/gestalt-proximity/)](https://www.nngroup.com/articles/gestalt-proximity/)
+
+Gestalt Principles of Design — Proximity, by Christopher Butler 
+
+2. Law of Commen Region: Objects that are near, or proximate to each other, tend to be grouped together.
+
+https://lawsofux.com/law-of-common-region/
+
+[The Principle of Common Region: Containers Create Groupings, by Aurora Harley](https://www.nngroup.com/articles/common-region/)
+
+3. Law of Similarity: The human eye tends to perceive similar elements in a design as a complete picture, shape, or group, even if those elements are separated.
+
+https://lawsofux.com/law-of-similarity/
+
+[Similarity Principle in Visual Design, by Aurora Harley](https://www.nngroup.com/articles/gestalt-similarity/)
+
+Gestalt Principles of Design — Similarity, by Christopher Butler 
+
 **Noem 2 dingen die je nog wil leren**
 
 1.
