@@ -124,19 +124,20 @@ Voeg de Dod "Je maakt gebruik van de gedeelde stylsheet, de CSS cascade specific
 
 Bewaar de verschillende bronnen uit de workshop in je learning journal, noteer per bron waar het over gaat en link naar de voorbeelden die je hebt gemaakt of gaat maken.
 
-Noem 2 dingen die je nog wil leren
+**Noem 2 dingen die je nog wil leren**
 
-Geef 1 iemand een compliment
+1.
+2.
 
 Voeg je DoD "Je hebt aantoonbaar gebruik gemaakt van Gestalt principes voor de layout compositie" toe aan je Portflow. Link bijvoorbeeld naar de issues die je hiervoor hebt aangemaakt.
 
 # Wrap Up 26-11-25
 
-1 minute paper in je learning journal
-
 **Wat was je code vraag, hoe heb je het opgelost? Link naar de oplossing.**
 
 Mijn codevraag was hoe je het navigatiemenu in de footer (met details en summery) helemaal laat zien op scheremen die groter zijn, zoals ipad en laptop.
+
+Hoe ik heb het opgelost? Ik heb hulp gevraagd aan Sanne.
 
 # .... 01-12-25
 
