@@ -144,13 +144,11 @@ https://lawsofux.com/law-of-common-region/
 
 https://lawsofux.com/law-of-similarity/
 
-[Similarity Principle in Visual Design, by Aurora Harley](https://www.nngroup.com/articles/gestalt-similarity/)
-
-Gestalt Principles of Design — Similarity, by Christopher Butler 
+[The Principle of Common Region: Containers Create Groupings, by Aurora Harley](https://www.nngroup.com/articles/common-region/)
 
 **Noem 2 dingen die je nog wil leren**
 
-1.
+1. 
 2.
 
 Voeg je DoD "Je hebt aantoonbaar gebruik gemaakt van Gestalt principes voor de layout compositie" toe aan je Portflow. Link bijvoorbeeld naar de issues die je hiervoor hebt aangemaakt.
