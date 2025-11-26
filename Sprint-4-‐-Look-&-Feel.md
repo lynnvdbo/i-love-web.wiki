@@ -132,8 +132,13 @@ Voeg je DoD "Je hebt aantoonbaar gebruik gemaakt van Gestalt principes voor de l
 
 # Wrap Up 26-11-25
 
-1 minutes paper in je learning
+1 minute paper in je learning journal
 
+**Wat was je code vraag, hoe heb je het opgelost? Link naar de oplossing.**
+
+Mijn codevraag was hoe je het navigatiemenu in de footer (met details en summery) helemaal laat zien op scheremen die groter zijn, zoals ipad en laptop.
+
+# .... 01-12-25
 
 
 
