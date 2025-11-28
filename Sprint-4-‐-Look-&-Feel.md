@@ -161,7 +161,7 @@ Mijn codevraag was hoe je het navigatiemenu in de footer (met details en summery
 
 Hoe ik heb het opgelost? Ik heb hulp gevraagd aan Sanne.
 
-# Vragenlijst 28-12-25
+# Vragenlijst zelftest 28-11-25
 
 
 <img width="555" height="333" alt="afbeelding" src="https://github.com/user-attachments/assets/2c8487ae-a1df-4f52-9e23-fe618b6a0bdc" />
@@ -174,9 +174,9 @@ Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototyp
  
 Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren. 🤓
  
-Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken. 🍗
+Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken. 🤓🍗
  
-Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg. 🍗
+Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg. 🤓🍗
  
 Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. 🍗
  
@@ -184,7 +184,7 @@ Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie k
  
 Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren. 🍗
 
-Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen. 🤓🍗
+Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen. 
  
 Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders. 🫣😅
  
