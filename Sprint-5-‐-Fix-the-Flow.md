@@ -6,3 +6,19 @@
 3. 
 
 **Welke JavaScript begrippen ui de vragenlijst van de Retrospect ken je nog niet, en ga je via de JS Fundametals deeltaak uitoefenen?**
+
+De workshop van vandaag bestond uit 3 opdrachten:
+1. de console
+2. het 3 stappenplan
+3. comments naar code
+
+Schrijf welke lesje je aan het doen bent van JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?
+
+Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan Portflow.
+
+Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown.
+
+
+
+
+
