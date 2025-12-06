@@ -125,6 +125,14 @@ RECAP
 * The parameters of a function are only accessible inside that function. (This concept is called variable scope)
 * You can store/save the result of a function in a variable.
 
+# Intro to strings
 
+In the first few chapters, you learned about numbers. In this one, you will learn about strings.
+
+Programming languages have what we call data types, these are the different types that variables can hold. In real life, a number (for example 35) is different than a name (for example "Sam"). One of them is a number, the other one is a string.
+
+<img width="770" height="447" alt="Scherm­afbeelding 2025-12-06 om 23 07 59" src="https://github.com/user-attachments/assets/5b859570-4a44-474a-b47f-45ed468883e3" />
+
+<img width="812" height="370" alt="Scherm­afbeelding 2025-12-06 om 23 09 03" src="https://github.com/user-attachments/assets/678e0c64-e419-4e50-ad7f-afe685e5eee3" />
 
 
