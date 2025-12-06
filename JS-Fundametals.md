@@ -151,10 +151,25 @@ RECAP
 RECAP
 * .length is a property of strings that returns the number of characters in a string.
 
-<img width="1646" height="733" alt="Scherm­afbeelding 2025-12-06 om 23 28 50" src="https://github.com/user-attachments/assets/edd36bd3-c738-40ee-b688-62799d998924" />
+<img width="1646" height="833" alt="Scherm­afbeelding 2025-12-06 om 23 28 50" src="https://github.com/user-attachments/assets/edd36bd3-c738-40ee-b688-62799d998924" />
 
 RECAP
 * A string is a text, a set of characters that you may write to represent a name, city, country, description, product title, etc.
 * Strings have to start with a double quote " and end with one.
 * Forgetting the double quotes around strings is the most common mistake that beginners make.
 * .length is a property of strings that returns the number of characters in a string.
+
+# Console.log
+
+<img width="738" height="656" alt="Scherm­afbeelding 2025-12-06 om 23 34 30" src="https://github.com/user-attachments/assets/7889d1ac-2895-4802-b469-f6f65a31ebfc" />
+
+Recap
+* console.log() allows you to visualize your code in the console.
+* The console is only visible to you (the developer), but not the end-user.
+* console.log() helps you find bugs.
+
+
+
+
+
+
