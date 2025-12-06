@@ -83,4 +83,7 @@ RECAP
 * return keyword can only be used inside a function.
 
 
+<img width="796" height="309" alt="Scherm­afbeelding 2025-12-06 om 18 40 00" src="https://github.com/user-attachments/assets/52467ca8-c868-4eff-83d4-296d1c2ce434" />
+
+<img width="1691" height="241" alt="Scherm­afbeelding 2025-12-06 om 18 40 21" src="https://github.com/user-attachments/assets/c2796139-1ae6-49d0-810a-00c189429646" />
 
