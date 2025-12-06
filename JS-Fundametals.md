@@ -12,7 +12,8 @@
 
 # Variable operations
 
-<img width="743" height="685" alt="Scherm­afbeelding 2025-12-06 om 17 31 27" src="https://github.com/user-attachments/assets/a26fa600-f0a1-4afb-a4a2-2cf8668dbb34" />
+<img width="743" height="685" alt="Scherm­afbeelding 2
+025-12-06 om 17 31 27" src="https://github.com/user-attachments/assets/a26fa600-f0a1-4afb-a4a2-2cf8668dbb34" />
 
 <img width="736" height="336" alt="Scherm­afbeelding 2025-12-06 om 17 32 38" src="https://github.com/user-attachments/assets/7132aa94-e296-46cb-93f8-c87ba8d06f84" />
 
@@ -213,6 +214,7 @@ RECAP
 * Pay attention to the way those methods are called: .toUpperCase() with a capital U and capital C. Same for .toLowerCase() with a capital L and capital C.
 * he () at the end of the method are required.
 
+<img width="579" height="496" alt="Scherm­afbeelding 2025-12-07 om 00 22 40" src="https://github.com/user-attachments/assets/62fc5e15-f8d4-4468-9d99-8175077a37dd" />
 
 
 
