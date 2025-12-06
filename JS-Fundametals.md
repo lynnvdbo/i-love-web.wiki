@@ -170,6 +170,13 @@ Recap
 
 # Console.log & functions
 
+<img width="724" height="660" alt="Scherm­afbeelding 2025-12-06 om 23 42 18" src="https://github.com/user-attachments/assets/f00d3e3d-6c45-4993-aa3d-044282c4af28" />
+
+Recap
+* console.log does NOT replace return
+*  console.log will never modify the result of a function; it will just show you a string or a number in the Console.
+
+
 
 
 
