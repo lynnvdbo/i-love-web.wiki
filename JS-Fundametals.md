@@ -74,13 +74,13 @@ We will dive deeper into how return works in the next few chapters, for now, rem
 
 Note that the return keyword can only be used inside a function.
 
+<img width="738" height="237" alt="Scherm­afbeelding 2025-12-06 om 18 09 09" src="https://github.com/user-attachments/assets/06b84b4c-a536-4c41-b678-2965e40f5fac" />
+
 
 RECAP
 * function is a reusable piece of code that performs some logic and gives you a result
 * The return keyword allows the function to give the result of its computation.
 * return keyword can only be used inside a function.
-
-
 
 
 
