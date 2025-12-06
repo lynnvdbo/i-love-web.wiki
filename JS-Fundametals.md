@@ -168,6 +168,9 @@ Recap
 * The console is only visible to you (the developer), but not the end-user.
 * console.log() helps you find bugs.
 
+# Console.log & functions
+
+
 
 
 
