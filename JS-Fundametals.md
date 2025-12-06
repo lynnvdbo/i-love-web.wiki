@@ -1,8 +1,21 @@
-Recap
-1.  let is a keyword that we use to create a new variable.
-1.  It is then followed by the name of the variable.
-1.  Then followed by the equal sign = which assigns it (or gives it a value)
-1.  Then followed by the value of the variable.
-1.  Make sure to give descriptive names for your variables.
-
 <img width="745" height="404" alt="Scherm­afbeelding 2025-12-06 om 17 27 31" src="https://github.com/user-attachments/assets/e13ab6c4-649a-4b6f-8ce7-7601fc7c6fe2" />
+
+Recap
+* let is a keyword that we use to create a new variable.
+* It is then followed by the name of the variable.
+* Then followed by the equal sign = which assigns it (or gives it a value)
+* Then followed by the value of the variable.
+* Make sure to give descriptive names for your variables.
+
+
+<img width="743" height="685" alt="Scherm­afbeelding 2025-12-06 om 17 31 27" src="https://github.com/user-attachments/assets/a26fa600-f0a1-4afb-a4a2-2cf8668dbb34" />
+
+<img width="736" height="336" alt="Scherm­afbeelding 2025-12-06 om 17 32 38" src="https://github.com/user-attachments/assets/7132aa94-e296-46cb-93f8-c87ba8d06f84" />
+
+Recap
+* The first time you define a variable, you have to define it with let.
+* The next time you use that variable, you should NOT use let anymore. Directly use the variable by its name.
+* variable + 3 performs an operation that adds 3 to the variable. It does NOT modify the variable.
+* Be careful of hardcoding. Do not replace variable + 3 with a number because we want our code to work for any value given to variable
+
+
