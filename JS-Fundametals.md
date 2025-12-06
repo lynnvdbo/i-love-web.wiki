@@ -93,6 +93,15 @@ CHAPTER RECAP
 * return keyword can only be used inside a function.
 * A parameter is a variable that a function receives.
 * Most functions will use that variable they receive and will compute the result based on it.
-* To call a function, you have to start with its name, then opening parentheses (, then the value you want to give to the parameter, and then a closing parenthesis ).
+* To call a function, you have to start with its name, then opening parentheses (, then the value you want to give to the parameter, and then a closing parenthesis )
 
+# Multiple parameters
+
+<img width="753" height="234" alt="Scherm­afbeelding 2025-12-06 om 18 54 21" src="https://github.com/user-attachments/assets/0cf16bbc-0a75-4f41-aa83-a4386cfb25f7" />
+
+<img width="752" height="524" alt="Scherm­afbeelding 2025-12-06 om 18 54 32" src="https://github.com/user-attachments/assets/09318365-e772-45e3-82c5-3bdd9a5fc150" />
+
+RECAP
+* Functions can have multiple parameters, they should be separated by a comma (and a space for readability)
+* The argument is a value passed to a function. The argument becomes the parameter for that specific function call.
 
