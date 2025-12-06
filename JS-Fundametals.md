@@ -109,12 +109,22 @@ RECAP
 <img width="804" height="531" alt="Scherm­afbeelding 2025-12-06 om 19 19 56" src="https://github.com/user-attachments/assets/0b06b0ef-ce00-44b2-8a33-3be44c69cdf9" />
 
 
-
 <img width="734" height="301" alt="Scherm­afbeelding 2025-12-06 om 19 25 02" src="https://github.com/user-attachments/assets/61cd5099-2cc6-4921-a4a1-711c424cd0bb" />
+
+
+<img width="854" height="173" alt="Scherm­afbeelding 2025-12-06 om 19 31 58" src="https://github.com/user-attachments/assets/f1098f16-5bdd-4623-a45c-f86c6cb995c6" />
 
 RECAP
 * The parameters of a function are only accessible inside that function. (This concept is called variable scope)
 * You can store/save the result of a function in a variable.
+
+# Chapter recap
+
+* Functions can have multiple parameters, they should be separated by a comma (and a space for readability)
+* The argument is a value passed to a function. The argument becomes the parameter for that specific function call.
+* The parameters of a function are only accessible inside that function. (This concept is called variable scope)
+* You can store/save the result of a function in a variable.
+
 
 
 
