@@ -51,4 +51,8 @@ For example, assuming we have a function sum, then writing sum(3, 5) will give u
 The function sum will then contain the needed logic to compute the sum of these 2 numbers.
 
 
+<img width="772" height="386" alt="Scherm­afbeelding 2025-12-06 om 18 02 51" src="https://github.com/user-attachments/assets/8dfaed35-4f1e-49c6-8b97-fb76202cc917" />
+
+<img width="751" height="488" alt="Scherm­afbeelding 2025-12-06 om 18 03 01" src="https://github.com/user-attachments/assets/247d78ce-a35b-4853-b06a-eb129f6d1e98" />
+
 
