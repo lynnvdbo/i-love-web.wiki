@@ -1,6 +1,6 @@
 <img width="745" height="404" alt="Scherm­afbeelding 2025-12-06 om 17 27 31" src="https://github.com/user-attachments/assets/e13ab6c4-649a-4b6f-8ce7-7601fc7c6fe2" />
 
-Recap
+**RECAP**
 * let is a keyword that we use to create a new variable.
 * It is then followed by the name of the variable.
 * Then followed by the equal sign = which assigns it (or gives it a value)
@@ -12,7 +12,7 @@ Recap
 
 <img width="736" height="336" alt="Scherm­afbeelding 2025-12-06 om 17 32 38" src="https://github.com/user-attachments/assets/7132aa94-e296-46cb-93f8-c87ba8d06f84" />
 
-Recap
+**RECAP**
 * The first time you define a variable, you have to define it with let.
 * The next time you use that variable, you should NOT use let anymore. Directly use the variable by its name.
 * variable + 3 performs an operation that adds 3 to the variable. It does NOT modify the variable.
@@ -23,8 +23,16 @@ Recap
 
 <img width="702" height="114" alt="Scherm­afbeelding 2025-12-06 om 17 46 16" src="https://github.com/user-attachments/assets/5f1c4dc8-8161-4322-ac2f-92343ff300c6" />
 
-Recap
-* The + operator adds the 2 numbers on its left and right
-* The * operator multiplies the 2 numbers on its left and right
+<img width="702" height="165" alt="Scherm­afbeelding 2025-12-06 om 17 50 36" src="https://github.com/user-attachments/assets/207d4243-ff9a-419e-afcf-fd6df3ba82f4" />
+
+
+**CHAPTER RECAP**
+*     The first time you define a variable, you have to define it with let
+*     The next time you use that variable, you should NOT use let any more. Just directly use the variable by its name.
+*     variable + 3 performs an operation that adds 3 to the variable. It does NOT modify the variable.
+*     Be careful of hardcoding. Do not replace variable + 3 with a number because we want our code to work for any value given to variable.
+*     The + operator adds the 2 numbers on its left and right
+*     The * operator multiplies the 2 numbers on its left and right
+
 
 
