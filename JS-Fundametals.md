@@ -190,8 +190,24 @@ Chapter recap
 * We will often console.log the sample usage so that you can see its values in the console.
 * Beware of hardcoding - the sample usage is only meant as an example.
 
+**String methods**
 
+In this chapter, we'll learn about 2 methods that you can call on strings.
 
+These are not properties but are rather methods. The reason why there's a distinction is that methods will perform an operation on the string. Let's see what that means by checking out the first method:
 
+METHODE 1 - .toUpperCase()
+
+<img width="734" height="741" alt="Scherm­afbeelding 2025-12-06 om 23 56 53" src="https://github.com/user-attachments/assets/01082559-b4dd-45c6-b71e-ac9d33fcac0a" />
+
+METHODE 1 - .toLowerCase()
+
+<img width="742" height="742" alt="Scherm­afbeelding 2025-12-06 om 23 57 19" src="https://github.com/user-attachments/assets/f19f145a-d58d-4131-8640-759e7c86201e" />
+
+RECAP
+* The .toUpperCase() method makes a new copy of a string while converting every single character to uppercase.
+* The .toLowerCase() method creates a copy of the string that is all in lower case.
+* Pay attention to the way those methods are called: .toUpperCase() with a capital U and capital C. Same for .toLowerCase() with a capital L and capital C.
+* he () at the end of the method are required.
 
 
