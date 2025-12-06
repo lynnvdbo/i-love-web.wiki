@@ -216,5 +216,12 @@ RECAP
 
 <img width="579" height="496" alt="Scherm­afbeelding 2025-12-07 om 00 22 40" src="https://github.com/user-attachments/assets/62fc5e15-f8d4-4468-9d99-8175077a37dd" />
 
+# Project recap
+
+* Define variables
+* Use operations (+, -, /, *)
+* Complete existing functions
+* Work with numbers
+* Work with strings
 
 
