@@ -18,4 +18,13 @@ Recap
 * variable + 3 performs an operation that adds 3 to the variable. It does NOT modify the variable.
 * Be careful of hardcoding. Do not replace variable + 3 with a number because we want our code to work for any value given to variable
 
+   
+<img width="709" height="114" alt="Scherm­afbeelding 2025-12-06 om 17 46 06" src="https://github.com/user-attachments/assets/b9c01a2a-dfb5-4aac-8602-461fdd8b23af" />
+
+<img width="702" height="114" alt="Scherm­afbeelding 2025-12-06 om 17 46 16" src="https://github.com/user-attachments/assets/5f1c4dc8-8161-4322-ac2f-92343ff300c6" />
+
+Recap
+* The + operator adds the 2 numbers on its left and right
+* The * operator multiplies the 2 numbers on its left and right
+
 
