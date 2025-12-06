@@ -148,7 +148,13 @@ RECAP
 
 <img width="736" height="425" alt="Scherm­afbeelding 2025-12-06 om 23 26 40" src="https://github.com/user-attachments/assets/5e35aac3-03dd-42b7-ab5f-6d16c0d00408" />
 
+RECAP
+* .length is a property of strings that returns the number of characters in a string.
+
 <img width="1646" height="733" alt="Scherm­afbeelding 2025-12-06 om 23 28 50" src="https://github.com/user-attachments/assets/edd36bd3-c738-40ee-b688-62799d998924" />
 
 RECAP
+* A string is a text, a set of characters that you may write to represent a name, city, country, description, product title, etc.
+* Strings have to start with a double quote " and end with one.
+* Forgetting the double quotes around strings is the most common mistake that beginners make.
 * .length is a property of strings that returns the number of characters in a string.
