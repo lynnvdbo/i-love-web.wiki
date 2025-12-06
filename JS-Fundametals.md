@@ -105,3 +105,13 @@ RECAP
 * Functions can have multiple parameters, they should be separated by a comma (and a space for readability)
 * The argument is a value passed to a function. The argument becomes the parameter for that specific function call.
 
+# Variable scope
+<img width="804" height="531" alt="Scherm­afbeelding 2025-12-06 om 19 19 56" src="https://github.com/user-attachments/assets/0b06b0ef-ce00-44b2-8a33-3be44c69cdf9" />
+
+RECAP
+* The parameters of a function are only accessible inside that function. (This concept is called variable scope)
+* You can store/save the result of a function in a variable.
+
+
+
+
