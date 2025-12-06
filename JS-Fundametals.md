@@ -55,4 +55,32 @@ The function sum will then contain the needed logic to compute the sum of these 
 
 <img width="751" height="488" alt="Scherm­afbeelding 2025-12-06 om 18 03 01" src="https://github.com/user-attachments/assets/247d78ce-a35b-4853-b06a-eb129f6d1e98" />
 
+The function keyword
+
+The function keyword is used to define a function. This allows you to group related code logic together to make a reusable task. More on that later on.
+The return keyword
+
+As you can see, the last line of that function is return.
+This is an important keyword. return is used to give the result of the function.
+
+Let's take an example in English:
+
+    What is the result of doubling 4?
+    The result is 8
+
+By having return number * 2 you're saying that the result of the double function is: number * 2 which in this example would be 8.
+
+We will dive deeper into how return works in the next few chapters, for now, remember that most functions will need to give the result of the computation by having a return at the end.
+
+Note that the return keyword can only be used inside a function.
+
+
+RECAP
+* function is a reusable piece of code that performs some logic and gives you a result
+* The return keyword allows the function to give the result of its computation.
+* return keyword can only be used inside a function.
+
+
+
+
 
