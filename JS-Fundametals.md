@@ -87,3 +87,12 @@ RECAP
 
 <img width="1691" height="241" alt="Scherm­afbeelding 2025-12-06 om 18 40 21" src="https://github.com/user-attachments/assets/c2796139-1ae6-49d0-810a-00c189429646" />
 
+CHAPTER RECAP
+* A function is a reusable piece of code that performs some logic and gives you a result
+* The return keyword allows the function to give the result of its computation.
+* return keyword can only be used inside a function.
+* A parameter is a variable that a function receives.
+* Most functions will use that variable they receive and will compute the result based on it.
+* To call a function, you have to start with its name, then opening parentheses (, then the value you want to give to the parameter, and then a closing parenthesis ).
+
+
