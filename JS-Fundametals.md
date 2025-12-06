@@ -204,6 +204,9 @@ METHODE 1 - .toLowerCase()
 
 <img width="742" height="742" alt="Scherm­afbeelding 2025-12-06 om 23 57 19" src="https://github.com/user-attachments/assets/f19f145a-d58d-4131-8640-759e7c86201e" />
 
+<img width="737" height="361" alt="Scherm­afbeelding 2025-12-07 om 00 09 29" src="https://github.com/user-attachments/assets/4b64cf8e-9a38-4cd3-ade4-0d6ef1e9dd77" />
+12-07 om 00.08.33.png…]()
+
 RECAP
 * The .toUpperCase() method makes a new copy of a string while converting every single character to uppercase.
 * The .toLowerCase() method creates a copy of the string that is all in lower case.
