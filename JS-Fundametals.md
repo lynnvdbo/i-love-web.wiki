@@ -1,3 +1,6 @@
+# Variables - Anatomy of variable declarations
+
+
 <img width="745" height="404" alt="Scherm­afbeelding 2025-12-06 om 17 27 31" src="https://github.com/user-attachments/assets/e13ab6c4-649a-4b6f-8ce7-7601fc7c6fe2" />
 
 **RECAP**
@@ -7,6 +10,7 @@
 * Then followed by the value of the variable.
 * Make sure to give descriptive names for your variables.
 
+# Variable operations
 
 <img width="743" height="685" alt="Scherm­afbeelding 2025-12-06 om 17 31 27" src="https://github.com/user-attachments/assets/a26fa600-f0a1-4afb-a4a2-2cf8668dbb34" />
 
@@ -18,7 +22,8 @@
 * variable + 3 performs an operation that adds 3 to the variable. It does NOT modify the variable.
 * Be careful of hardcoding. Do not replace variable + 3 with a number because we want our code to work for any value given to variable
 
-   
+# Addition & multiplication
+
 <img width="709" height="114" alt="Scherm­afbeelding 2025-12-06 om 17 46 06" src="https://github.com/user-attachments/assets/b9c01a2a-dfb5-4aac-8602-461fdd8b23af" />
 
 <img width="702" height="114" alt="Scherm­afbeelding 2025-12-06 om 17 46 16" src="https://github.com/user-attachments/assets/5f1c4dc8-8161-4322-ac2f-92343ff300c6" />
@@ -26,13 +31,24 @@
 <img width="702" height="165" alt="Scherm­afbeelding 2025-12-06 om 17 50 36" src="https://github.com/user-attachments/assets/207d4243-ff9a-419e-afcf-fd6df3ba82f4" />
 
 
-**CHAPTER RECAP**
+# CHAPTER RECAP
 *     The first time you define a variable, you have to define it with let
 *     The next time you use that variable, you should NOT use let any more. Just directly use the variable by its name.
 *     variable + 3 performs an operation that adds 3 to the variable. It does NOT modify the variable.
 *     Be careful of hardcoding. Do not replace variable + 3 with a number because we want our code to work for any value given to variable.
 *     The + operator adds the 2 numbers on its left and right
 *     The * operator multiplies the 2 numbers on its left and right
+
+# Introduction to functions
+
+These are also examples of functions.
+
+A function is a reusable piece of code that performs some logic and gives you a result.
+
+For example, a sum function is a function that sums 2 numbers and returns the result.
+For example, assuming we have a function sum, then writing sum(3, 5) will give us the sum of 3 and 5 which is 8.
+
+The function sum will then contain the needed logic to compute the sum of these 2 numbers.
 
 
 
