@@ -140,4 +140,14 @@ RECAP
 * Strings have to start with a double quote " and end with one.
 * Forgetting the double quotes around strings is the most common mistake that beginners make.
 
+# String length
 
+<img width="746" height="555" alt="Scherm­afbeelding 2025-12-06 om 23 16 49" src="https://github.com/user-attachments/assets/156a198c-97e9-4782-aed1-ed640aae24d9" />
+
+<img width="738" height="318" alt="Scherm­afbeelding 2025-12-06 om 23 17 36" src="https://github.com/user-attachments/assets/127ff19d-4cd7-43a3-8e30-f7ab53a932d8" />
+
+<img width="753" height="271" alt="Scherm­afbeelding 2025-12-06 om 23 25 52" src="https://github.com/user-attachments/assets/a7a9b87f-4720-461d-8a9d-0d4305d006f4" />
+
+
+RECAP
+* .length is a property of strings that returns the number of characters in a string.
