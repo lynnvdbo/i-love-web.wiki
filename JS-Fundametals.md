@@ -146,8 +146,7 @@ RECAP
 
 <img width="738" height="318" alt="Scherm­afbeelding 2025-12-06 om 23 17 36" src="https://github.com/user-attachments/assets/127ff19d-4cd7-43a3-8e30-f7ab53a932d8" />
 
-<img width="753" height="271" alt="Scherm­afbeelding 2025-12-06 om 23 25 52" src="https://github.com/user-attachments/assets/a7a9b87f-4720-461d-8a9d-0d4305d006f4" />
-
+<img width="736" height="425" alt="Scherm­afbeelding 2025-12-06 om 23 26 40" src="https://github.com/user-attachments/assets/5e35aac3-03dd-42b7-ab5f-6d16c0d00408" />
 
 RECAP
 * .length is a property of strings that returns the number of characters in a string.
