@@ -135,4 +135,9 @@ Programming languages have what we call data types, these are the different type
 
 <img width="812" height="370" alt="Scherm­afbeelding 2025-12-06 om 23 09 03" src="https://github.com/user-attachments/assets/678e0c64-e419-4e50-ad7f-afe685e5eee3" />
 
+RECAP
+* A string is a text, a set of characters that you may write to represent a name, city, country, description, product title, etc.
+* Strings have to start with a double quote " and end with one.
+* Forgetting the double quotes around strings is the most common mistake that beginners make.
+
 
