@@ -174,9 +174,21 @@ Recap
 
 Recap
 * console.log does NOT replace return
-*  console.log will never modify the result of a function; it will just show you a string or a number in the Console.
+* console.log will never modify the result of a function; it will just show you a string or a number in the Console.
 
+# Sample usage
 
+<img width="1649" height="272" alt="Scherm­afbeelding 2025-12-06 om 23 52 06" src="https://github.com/user-attachments/assets/82653e36-32e7-474f-9825-65dd0bab4e1c" />
+
+Chapter recap
+* console.log() allows you to visualize your code in the console.
+* The console is only visible to you (the developer), but not the end-user.
+* console.log() helps you find bugs.
+* console.log does NOT replace return
+* console.log will never modify the result of a function; it will just show you a string or a number in the Console.
+* Sample usage is meant to show you examples of how your functions will be called.
+* We will often console.log the sample usage so that you can see its values in the console.
+* Beware of hardcoding - the sample usage is only meant as an example.
 
 
 
