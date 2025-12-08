@@ -20,7 +20,13 @@ Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown.
 
 # .... planning - 03/12/25
 
-# ui events - 08/12/25
+# UI events - 08/12/25
+
+Post de link van jouw UI events repo in teams.
+
+Hoeveel van de experimenten heb je al gemaakt? Plan in je project board wanneer je andere experimenten gaat maken.
+
+Bedenken
 
 
 
