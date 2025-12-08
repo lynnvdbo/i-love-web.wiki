@@ -18,6 +18,10 @@ Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie o
 
 Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown.
 
+# .... planning - 03/12/25
+
+# ui events - 08/12/25
+
 
 
 
