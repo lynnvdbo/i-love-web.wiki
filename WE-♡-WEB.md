@@ -196,24 +196,21 @@ Robust -> compatible met hulpsoftware
 1.3.1 
 in mensentaal: "alles wat je met vormgeven duidelijk maakt moet je ook in code of tekst duidelijk maken."
 
-4.1.2
-in mensentaal: ."
+4.1.2 - eist naam en rol
+in mensentaal: ""
 
 
 
+NO ARIA is better than BAD ARIA
 
 
 
+html role="presentation"
+html role="none"
+niet goed haalt alle h2 dingen ens weg
 
 
-
-
-
-
-
-
-
-Curb cut effect voorbeeld:
+CURB CUT effect voorbeeld:
 Mensen met een rolstoel word er een curl in stoeprand ontworpen , maar als je met een winkelwagen bijv komt is die curl in de stoep jou ook aan het helpen.
 
 WCAG 
