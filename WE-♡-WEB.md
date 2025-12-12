@@ -166,6 +166,30 @@ How is it organized?
 architecture
 
 
+# Brian Bos 12-12-25
+
+Brian Bos gaf een presentatie over digitale toegankelijkheid. Hij is werkzaam bij Accessibility.nl dat onderdeel van Bartimeus is.
+
+55 richtlijnen criteria
+
+2 meeste afgekeurde criteria:
+
+1. 
+
+
+curb cut
+Mensen met een rolstoel word er een curl in stoeprand ontworpen , maar als je met een winkelwagen bijv komt is die curl in de stoep jou ook aan het helpen.
+
+
+
+je kan niet alles automatisch testen
+
+
+
+
+
+
+
 
 
 
