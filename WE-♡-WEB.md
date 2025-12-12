@@ -170,19 +170,67 @@ architecture
 
 Brian Bos gaf een presentatie over digitale toegankelijkheid. Hij is werkzaam bij Accessibility.nl dat onderdeel van Bartimeus is.
 
+Je kan niet alles automatisch testen
+
 55 richtlijnen criteria
 
-2 meeste afgekeurde criteria:
-
-1. 
+De meest 2 WCAG afgekeurde criteria: 1.3.1 en 4.1.2 
 
 
-curb cut
+1.2.3:
+
+1 - principe
+
+Heb je er 4 van
+
+Percievable -> output 
+Operable -> input is die te bedienen met muis? - toetsenbord? als je helemeal verlamt bent?
+Understandabel -> output moet ook begrepen worden. als je de taal niet goed aangeeft
+Robust -> compatible met hulpsoftware
+
+2 - richtlijn
+3- Succescritirea 
+
+
+
+1.3.1 
+in mensentaal: "alles wat je met vormgeven duidelijk maakt moet je ook in code of tekst duidelijk maken."
+
+4.1.2
+in mensentaal: ."
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Curb cut effect voorbeeld:
 Mensen met een rolstoel word er een curl in stoeprand ontworpen , maar als je met een winkelwagen bijv komt is die curl in de stoep jou ook aan het helpen.
 
+WCAG 
+1 relevante situatie
+2 ei
+3 uitzonderingen
 
 
-je kan niet alles automatisch testen
+WCAG is technologie agnostisch
+daarom ook toe te passen op apps, documenten, games, informatiezuilen etc etc.
+
+
+
+
+
+
+
 
 
 
