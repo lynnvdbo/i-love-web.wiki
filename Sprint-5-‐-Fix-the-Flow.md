@@ -56,6 +56,21 @@ Als er er maar eentje is en die ligt plat hebben we niks anders en concurrentie.
 
 Voeg je werk voor de UI events deeltaak toe aan portflow
 
+# User test - 12/12/25
+
+- Hoe ging het testen met een testpersoon? Is het gelukt om diegene hardop te laten praten, de testpersoon niet te beinvloeden en geen vragen tussendoor te beantwoorden?
+
+Het ging goed en ik kon de user hardop laten denken. Ik het nog wel lastig om mijn mond te houden en niet tussendoor dingen te zeggen.
+
+- Wat ging goed bij de user test en wat zou de volgende keer beter doen?
+
+De tester wist wat hij moest doen en wat ik beter kan doen de volgende keer is aantekeningen maken.
+
+- Hoe ging de tweede user test? Zijn daar nog verbeterpunten uitgekomen die je volgende week gaat aanpakken? Maak een lijstje in het issue wat je gaat aanpassen.
+
+Ja verbeterpunt wat om het nog iets duidelijker te maken door het wat groter te maken, dus ik heb dat daarna gelijk gedaan.
+
+Voeg je Dod user tesst toe aan portflow.
 
 
 
