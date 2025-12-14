@@ -24,7 +24,7 @@ De workshop van vandaag bestond uit 3 opdrachten:
 
 **Hoeveel van de experimenten heb je al gemaakt? Plan in je project board wanneer je andere experimenten gaat maken.**
 
-**Bedenk in de trein welke UI event je kan toepassen in de opdracht van de opdrachtgever. Schrijf hiervoor een user story op je project. **
+**Bedenk in de trein welke UI event je kan toepassen in de opdracht van de opdrachtgever. Schrijf hiervoor een user story op je project.**
 
 - ik wil als gebruiker op een knop kunnen hoveren en dat daarbij een interactie is wat de muis meevolgt op de button -
 
