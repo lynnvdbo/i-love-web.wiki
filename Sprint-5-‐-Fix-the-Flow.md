@@ -38,6 +38,27 @@ Bedenk in de trein welke UI event je kan toepassen in de opdracht van de opdrach
 - ik wil als gebruiker op een knop kunnen hoveren en dat daarbij een interactie is wat de muis meevolgt op de button -
 
 
+# Sprint 5 - 10/12/25
+
+**Schrijf iets wat je hiervoor nog niet wist over HTML, over CSS en over JS. Link naar bronnen van elk voorbeeld.**
+
+**Wat ga je voor vrijdag toevoegen aan je interactie voor de opdrachtgever? Wat wil je vrijdag testen?**
+
+ik wil testen of de gebruiker weet wat hij moet doen en of het lukt om te liken en unliken.
+
+**Wat is je favoriete browser, en waarom? Welke ga je na vandaag proberen?**
+
+Firefox vind ik een fijne die snel en prima werkt. Ik heb de browser Zen gedownload, dus die kan ik een keertje uit proberen.
+
+**En een doordenker: waarom denk je dat het goed is voor de eindgebruikers dat er meerder browsers bestaan?**
+
+Als er er maar eentje is en die ligt plat hebben we niks anders en concurrentie. Ze blijven elkaar ophypen en uitdagen.
+
+Voeg je werk voor de UI events deeltaak toe aan portflow
+
+
+
+
 
 
 
