@@ -28,7 +28,6 @@ De workshop van vandaag bestond uit 3 opdrachten:
 
 - ik wil als gebruiker op een knop kunnen hoveren en dat daarbij een interactie is wat de muis meevolgt op de button -
 
-
 # Sprint 5 - 10/12/25
 
 **Schrijf iets wat je hiervoor nog niet wist over HTML, over CSS en over JS. Link naar bronnen van elk voorbeeld.**
