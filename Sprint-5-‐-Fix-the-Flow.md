@@ -18,7 +18,14 @@ Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie o
 
 Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown.
 
-# .... planning - 03/12/25
+# Programming User Interaction - 03/12/25
+
+De workshop van vandaag bestond uit 3 opdrachten: de Console, het 3 stappenplan en van Comments naar Code. Schrijf hoe ver je bent gekomen met de 3e opdracht en wat moet je daarvoor nog doen?
+
+Schrijf welk lesje je aan het doen bent van de JS Fundamentala deeltaak. Wat heb je bij de vorige les geleerd?
+
+Voeg de Dod "je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan je portflow. Link bijvoorbeeld naar het issue met de user story en wireflow en breakdown schets.
+
 
 # UI events - 08/12/25
 
