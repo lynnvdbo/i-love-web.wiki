@@ -7,25 +7,18 @@
 
 **Welke JavaScript begrippen ui de vragenlijst van de Retrospect ken je nog niet, en ga je via de JS Fundametals deeltaak uitoefenen?**
 
+# Programming User Interaction - 03/12/25
+
 De workshop van vandaag bestond uit 3 opdrachten:
 1. de console
 2. het 3 stappenplan
 3. comments naar code
 
-Schrijf welke lesje je aan het doen bent van JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?
+**Schrijf hoe ver je bent gekomen met de 3e opdracht en wat moet je daar nog aan doen?**
 
- ⚠️ Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan Portflow.
+**Schrijf welke lesje je aan het doen bent van JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?**
 
-Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown.
-
-# Programming User Interaction - 03/12/25
-
-**De workshop van vandaag bestond uit 3 opdrachten: de Console, het 3 stappenplan en van Comments naar Code. Schrijf hoe ver je bent gekomen met de 3e opdracht en wat moet je daarvoor nog doen?**
-
-**Schrijf welk lesje je aan het doen bent van de JS Fundamentala deeltaak. Wat heb je bij de vorige les geleerd?**
-
- ⚠️ Voeg de Dod "je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan je portflow. Link bijvoorbeeld naar het issue met de user story en wireflow en breakdown schets.
-
+ ⚠️ Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan Portflow. Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown.
 
 # UI events - 08/12/25
 
