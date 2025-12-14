@@ -63,6 +63,9 @@ De workshop van vandaag bestond uit 3 opdrachten:
  ⚠️ Voeg je Dod user tesst toe aan portflow.
 
 
+# Checkout - 15/12/25
+
+
 
 
 
