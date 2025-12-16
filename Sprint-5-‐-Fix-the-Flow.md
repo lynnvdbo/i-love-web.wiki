@@ -63,7 +63,22 @@ De workshop van vandaag bestond uit 3 opdrachten:
  ⚠️ Voeg je Dod user tesst toe aan portflow. "Je hebt aan de hand van een testplan een user test gedaan, de testresultaten gebruikt voor een nieuwe versie, en opnieuw getest" ✅
 
 
-# Checkout - 15/12/25
+# Navigeren en labels - 15/12/25
+
+**Stel jezelf 3 studievragen over navigeren en labels.**
+ 1.
+ 2.
+ 3.
+(studievragen zijn moeilijke proefwerkvragen die je na vandaag zou kan beantwoorden)
+
+Wat heb je geleerd van de "Opdracht User test bespreken? Verwerk de feebdack in je issue.
+ 
+
+
+
+
+
+
 
 
 
