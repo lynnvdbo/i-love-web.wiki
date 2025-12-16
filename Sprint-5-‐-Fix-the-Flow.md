@@ -18,7 +18,7 @@ De workshop van vandaag bestond uit 3 opdrachten:
 
 **Schrijf welke lesje je aan het doen bent van JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?**
 
- ⚠️ Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan Portflow. Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown.
+ ⚠️ Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan Portflow. Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown. ✅
 
 # UI events - 08/12/25
 
