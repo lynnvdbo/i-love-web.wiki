@@ -60,7 +60,7 @@ De workshop van vandaag bestond uit 3 opdrachten:
 
 - Ja verbeterpunt wat om het nog iets duidelijker te maken door het wat groter te maken, dus ik heb dat daarna gelijk gedaan.
 
- ⚠️ Voeg je Dod user tesst toe aan portflow.
+ ⚠️ Voeg je Dod user tesst toe aan portflow. "Je hebt aan de hand van een testplan een user test gedaan, de testresultaten gebruikt voor een nieuwe versie, en opnieuw getest"
 
 
 # Checkout - 15/12/25
