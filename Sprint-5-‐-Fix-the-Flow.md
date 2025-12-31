@@ -44,7 +44,7 @@ De workshop van vandaag bestond uit 3 opdrachten:
 
 - Als er er maar eentje is en die ligt plat hebben we niks anders en concurrentie. Ze blijven elkaar ophypen en uitdagen.
 
- ⚠️ Voeg je werk voor de UI events deeltaak toe aan portflow
+ ⚠️ Voeg je werk voor de UI events deeltaak toe aan portflow ✅
 
 # User test - 12/12/25
 
