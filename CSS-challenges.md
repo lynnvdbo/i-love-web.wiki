@@ -42,6 +42,7 @@ https://codepen.io/lynnvdbo/pen/dPMwwQb
 
 # Magnify
 https://codepen.io/lynnvdbo/pen/yyOGZEw
+https://codepen.io/shooft/pen/NWoBPKr?editors=0100
 
 # Scroll-Driven Animation (werkt alleen in google chrome)
 https://codepen.io/lynnvdbo/pen/EaKBPgV
