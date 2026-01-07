@@ -48,7 +48,9 @@ https://codepen.io/shooft/pen/NWoBPKr?editors=0100
 # Scroll-Driven Animation (werkt alleen in google chrome)
 https://codepen.io/lynnvdbo/pen/EaKBPgV
 
-# Font Face CSS
+# @Font Face CSS
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face
+
 Lettertype downloaden op macbook, vervolgens een mapje "fonts" aanmaken in je file en dan je lettertypes kopieren en plakken erin.
 
 <img width="340" height="152" alt="Scherm­afbeelding 2026-01-07 om 21 54 33" src="https://github.com/user-attachments/assets/b2c21f30-4697-43b4-b00b-8ad02bc0824b" />
