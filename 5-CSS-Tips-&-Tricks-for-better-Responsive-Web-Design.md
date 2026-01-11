@@ -106,5 +106,25 @@ als je twijfelt over browser compatibility kan je altijd ze beide opschrijven en
 <img width="336" height="283" alt="Scherm­afbeelding 2026-01-11 om 23 50 27" src="https://github.com/user-attachments/assets/cafe2cff-36f2-4d42-b1f2-f9360f0e879e" />
 
 
-#  5 - HTML inert attribuut## 
+#  5 - HTML inert attribuut
+
+dit is een tool voor je hamburger menu. 
+
+normaal zet je je memus op hidden zodat je ze niet zien, maar voor toegangelijkheid is dit niet handig want de tab zal er alsnog doorheen zien.
+
+hidden elements are stil table and remain the accessibility tree. oplossing je kan `<nav inert>` gebruiken.
+
+<img width="491" height="259" alt="Scherm­afbeelding 2026-01-11 om 23 55 01" src="https://github.com/user-attachments/assets/f46277ff-1b12-48c2-bed8-6727d2b91869" />
+
+make sure in javascript to add or remove the inert attribute  whenever you hide or show the element. 
+
+<img width="443" height="265" alt="Scherm­afbeelding 2026-01-11 om 23 55 25" src="https://github.com/user-attachments/assets/e8427610-2d71-452c-b3f8-ecfe9081befe" />
+
+
+<img width="579" height="287" alt="Scherm­afbeelding 2026-01-11 om 23 56 07" src="https://github.com/user-attachments/assets/e28c6596-204b-4ec1-ad8b-ae5650cc838d" />
+
+this is a more advanced techniek.  om een goed en gebruikvriendelijke hamburger menu te maken check deze video!
+
+https://www.youtube.com/watch?v=m7YDWNz65iI
+
 
