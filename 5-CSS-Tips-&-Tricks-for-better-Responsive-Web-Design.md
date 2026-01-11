@@ -31,11 +31,16 @@ font-=size: 1.5ren; is 16px x 1,5 = 24px
 
 <img width="344" height="108" alt="Scherm­afbeelding 2026-01-11 om 22 43 13" src="https://github.com/user-attachments/assets/b4d47035-bd4d-4916-a313-d82d42768939" />
 
+maar als je dit toepast is 10% op dekstop heel groot en op mobiel weer veelste klein dus hebben we een minimum size nodig en de beste oplossing daarvoor is een [clamp](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp) function
 
+<img width="628" height="138" alt="Scherm­afbeelding 2026-01-11 om 22 50 23" src="https://github.com/user-attachments/assets/3c76e1a9-fa6f-4c03-b6d8-8c038ea62662" />
 
+met clamp you can provide three values
+1. minium valjue - 1.8rem
+2. prefend value - 10vw
+3 max value - 5rem
 
-
-
+clamp funtion will always use 10vw width as long as our minimum of maximum value is mot reached
 
 
 
