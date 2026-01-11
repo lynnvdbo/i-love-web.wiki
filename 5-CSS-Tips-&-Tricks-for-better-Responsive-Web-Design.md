@@ -49,6 +49,38 @@ er is alleen een probleem zodra je gaat inzoomen en uitzoomen met je muis bijv d
 
 #  3 - Responsive images
 
+by default html img are not responsive. je zou dan je img een max widtg 100% geven maar de img zal dan dunner mee stretchen or disort en dat is vanwege de height and width attribute in html 
+for SE) reasons is het toegestaan om  to defind de heigth en widt in HTML.
+
+<img width="800" height="382" alt="Scherm­afbeelding 2026-01-11 om 23 12 50" src="https://github.com/user-attachments/assets/30acfab4-5368-4a89-ab21-d723344194a4" />
+\\
+
+aspect-ratio:
+<img width="797" height="392" alt="Scherm­afbeelding 2026-01-11 om 23 14 06" src="https://github.com/user-attachments/assets/55b5778a-8078-46f6-8777-bcdc1f79db38" />
+
+aspect-ratio: 1/1
+<img width="794" height="393" alt="Scherm­afbeelding 2026-01-11 om 23 14 25" src="https://github.com/user-attachments/assets/a9b2ca40-773c-47db-9a39-95b6f5e122fb" />
+
+aspect-ratio: 16/9
+<img width="770" height="385" alt="Scherm­afbeelding 2026-01-11 om 23 15 01" src="https://github.com/user-attachments/assets/875cbf9b-98b6-48df-870d-542ae5d7e065" />
+
+aspect-ratio 9/16
+<img width="794" height="398" alt="Scherm­afbeelding 2026-01-11 om 23 15 29" src="https://github.com/user-attachments/assets/bef3bb91-91eb-462c-9c7b-c16e2827c73e" />
+
+bij de laatste gaan de fotos zien de fotos er stretched uit omdat ze de ruimte willen vullen. als dit gebeurt moet je de [object-fit](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit) gebruiken.
+
+<img width="794" height="449" alt="Scherm­afbeelding 2026-01-11 om 23 19 30" src="https://github.com/user-attachments/assets/08fec0ec-c552-452a-b5e7-47cf4395a355" />
+
+maar dan gebeurt er dit met "contain" omdat de aspect-radio 9/16 is .
+
+<img width="650" height="359" alt="Scherm­afbeelding 2026-01-11 om 23 20 36" src="https://github.com/user-attachments/assets/836d903c-b424-4eaa-b6b3-899b07f3d698" />
+
+als je object-fit: cover; gebruikt gaat het wel goed. maar als je dan 1/1 doen zoomt hij wel de foto in en snijd hij dingen af
+
+<img width="798" height="451" alt="Scherm­afbeelding 2026-01-11 om 23 21 19" src="https://github.com/user-attachments/assets/6f15bd1d-655a-4258-8e31-5347bf0a4059" />
+ 
+
+
 #  4 - Dynamic viewport height
 
 #  5 - HTML inert attribuut## 
