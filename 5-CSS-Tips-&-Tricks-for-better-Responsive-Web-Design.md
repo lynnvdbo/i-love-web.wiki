@@ -83,5 +83,26 @@ als je object-fit: cover; gebruikt gaat het wel goed. maar als je dan 1/1 doen z
 
 #  4 - Dynamic viewport height
 
+100vh
+
+als je dit invult "height: 100vh" wordrt het hele scherm bedenkt.
+
+<img width="792" height="451" alt="Scherm­afbeelding 2026-01-11 om 23 43 00" src="https://github.com/user-attachments/assets/5e984841-a434-4f8b-8dcb-02dbef4e07bd" />
+
+maar het probleem is als je op mobiel kijkt je naar beneden moet scrollen. hier is het element groter dan het beeldscherm. je kan dit alleen testen en zien op een echte telefoon, want in browser development ziet het er goed uit. Dit gebeurt omdat mobiele browsers reserve space voor de UI elementen zoals de addres bar en die is niet accounted bij de 100 viewport.
+
+<img width="265" height="487" alt="Scherm­afbeelding 2026-01-11 om 23 44 06" src="https://github.com/user-attachments/assets/813566c2-5079-4dc0-b0d6-f646c8b544c8" />
+
+om dit te fixen heeft CSS iets nieuws "dvh = dynamic viewport height"
+Je kan ziet dat de blauwe border nu te zien is ook onderin.
+
+
+<img width="784" height="506" alt="Scherm­afbeelding 2026-01-11 om 23 48 31" src="https://github.com/user-attachments/assets/8332b002-7fd1-4e22-93c6-a172bbc1f646" />
+
+
+
+
+
+
 #  5 - HTML inert attribuut## 
 
