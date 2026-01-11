@@ -37,8 +37,8 @@ maar als je dit toepast is 10% op dekstop heel groot en op mobiel weer veelste k
 
 met clamp you can provide three values
 1. minium valjue - 1.8rem
-2. prefend value - 10vw
-3 max value - 5rem
+1. prefend value - 10vw
+1. max value - 5rem
 
 clamp funtion will always use 10vw width as long as our minimum of maximum value is mot reached
 
