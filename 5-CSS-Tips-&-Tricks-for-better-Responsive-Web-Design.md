@@ -20,6 +20,25 @@ relatieve eenheid. This function will calculate welke of values is smaller. on a
 
 #  2 - Responsive font-sizes
 
+dont use px maar rem
+
+rem = "The root element font-size"
+
+font-=size: 1.5ren; is 16px x 1,5 = 24px
+
+
+10vw skates the font size to 10% of the viewport
+
+<img width="344" height="108" alt="Scherm­afbeelding 2026-01-11 om 22 43 13" src="https://github.com/user-attachments/assets/b4d47035-bd4d-4916-a313-d82d42768939" />
+
+
+
+
+
+
+
+
+
 #  3 - Responsive images
 
 #  4 - Dynamic viewport height
