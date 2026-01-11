@@ -100,8 +100,10 @@ Je kan ziet dat de blauwe border nu te zien is ook onderin.
 <img width="784" height="506" alt="Scherm­afbeelding 2026-01-11 om 23 48 31" src="https://github.com/user-attachments/assets/8332b002-7fd1-4e22-93c6-a172bbc1f646" />
 
 
+als je twijfelt over browser compatibility kan je altijd ze beide opschrijven en de browser zal degene negeren dat niet werkt.
 
 
+<img width="336" height="283" alt="Scherm­afbeelding 2026-01-11 om 23 50 27" src="https://github.com/user-attachments/assets/cafe2cff-36f2-4d42-b1f2-f9360f0e879e" />
 
 
 #  5 - HTML inert attribuut## 
