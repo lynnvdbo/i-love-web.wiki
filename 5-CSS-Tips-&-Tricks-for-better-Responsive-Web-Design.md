@@ -16,7 +16,7 @@ Dit:
 `padding: min(5em, 8%);`
 
 5em is een fixed unit en met de komma is de 8% een tweede waarde. Dit is nu een 
-relatieve eenheid. This function will calculate welke of values  is smaller. on a desktop screen wat is realy wide 5em is smaller dan 8^\% paren element en dat is in this case the body. dus 8% van screen maar als je resize window smaller design er is een punt dat 8% van screeen is smaller dan 5em dus min function swtich en kiest 8& voor de padding en omdat 8% een relevant unit is wordt het smaller en smaller als het scherm smaller wordt
+relatieve eenheid. This function will calculate welke of values is smaller. on a desktop screen wat is realy wide 5em is smaller dan 8^\% paren element en dat is in this case the body. dus 8% van screen maar als je resize window smaller design er is een punt dat 8% van screeen is smaller dan 5em dus min function swtich en kiest 8& voor de padding en omdat 8% een relevant unit is wordt het smaller en smaller als het scherm smaller wordt
 
 #  2 - Responsive font-sizes
 
