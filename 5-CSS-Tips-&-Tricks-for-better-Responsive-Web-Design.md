@@ -4,13 +4,11 @@ https://www.youtube.com/watch?v=2IV08sP9m3U
 
 Using de [min()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/min) function
 
-.containter {
+Inplaats van dit:
 
-width: 400px;
-background-color: white;
-box-shadow: 0 3px 10px rgb(0, 0, 0, 0,05);
-border-radius: 1em;
-}
+<img width="343" height="302" alt="Scherm­afbeelding 2026-01-11 om 22 03 41" src="https://github.com/user-attachments/assets/625615bf-f329-4562-9f4a-9821349f24bc" />
+
+Dit:
 
 <img width="524" height="234" alt="Scherm­afbeelding 2026-01-09 om 11 58 45" src="https://github.com/user-attachments/assets/f82c1110-69a4-4809-9e40-9e4f0c92739c" />
 
@@ -18,7 +16,7 @@ border-radius: 1em;
 `padding: min(5em, 8%);`
 
 5em is een fixed unit en met de komma is de 8% een tweede waarde. Dit is nu een 
-relatieve eenheid
+relatieve eenheid. This function will calculate welke of values  is smaller. on a desktop screen wat is realy wide 5em is smaller dan 8^\% paren element en dat is in this case the body. dus 8% van screen maar als je resize window smaller design er is een punt dat 8% van screeen is smaller dan 5em dus min function swtich en kiest 8& voor de padding en omdat 8% een relevant unit is wordt het smaller en smaller als het scherm smaller wordt
 
 #  2 - Responsive font-sizes
 
