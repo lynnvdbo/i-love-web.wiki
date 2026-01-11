@@ -42,6 +42,9 @@ met clamp you can provide three values
 
 clamp funtion will always use 10vw width as long as our minimum of maximum value is mot reached
 
+er is alleen een probleem zodra je gaat inzoomen en uitzoomen met je muis bijv dan schaalt hij niet mee groot of klein omdat viewport is based on the viewport en nothing else other untis like rem and pixels for example they can zoom in. dus om dit te fixen moeten we vw combineren met een zoomable unit zoasl rem bijv. Daarvoor gebruik je de [Calc](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/calc) function in CSS. 
+
+<img width="751" height="139" alt="Scherm­afbeelding 2026-01-11 om 23 00 41" src="https://github.com/user-attachments/assets/eaa40f47-d0b9-4345-9b62-03c5b54d24a3" />
 
 
 #  3 - Responsive images
