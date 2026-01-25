@@ -49,17 +49,12 @@ search
 listpage
 productpagina
 
-
 **lower funnel als je betaalt inloggen**
 - basket
 - checkout
 - login
-after sales
-account buying
-
-**What about the team upper**
-navigation team product page inspire price promo cms team
-recommendations product api catalog search and ranking seo adn more
+- after sales
+- account buying
 
 **Product page team**
 
@@ -77,29 +72,25 @@ recommendations product api catalog search and ranking seo adn more
 - NODE
 - JS
 
+Design System
 
-**what about design system**
-
-is een centrale plaats waar je design voor bedrijf regelt en waar je code standaard weglegd voor constantie
+> Een design system is een centrale verzameling van herbruikbare UI-componenten, richtlijnen en principes die fungeren als één enkele bron van waarheid voor het ontwerpen en bouwen van digitale producten, wat zorgt voor consistentie, efficiëntie en een betere samenwerking tussen design en development teams.
  
-
-Hun design system is Vitamin Play
+Hun design system:
+> Vitamin Play
 
 Slogan
 > experience to move people trougth the wonder of psort enable by vitamine play
-
 
 Design token voorbeelden
 * #3643ba
 * cobait-500
 * --vp-semantic-color-content-brand
 
+>  Design and Engineering speak the same language
 
-1. design and engineering speak the same language
+Design tokens
 
-
-design tokens
-- 
 foundations
 * website
 * apps
@@ -119,7 +110,8 @@ enhancing quality of the user interfaces, by using establishe design best practi
 * accessibility
 * onboarding adn training
 
-TIP niet meerdere dan 1 frameworks gebruiken 
+TIP 
+> niet meerdere dan 1 frameworks gebruiken 
 
 Fronted library
 foundation
@@ -128,7 +120,7 @@ foundation
 * icon
 * typo
 * border
-componenten
+* componenten
 * button 
 * accordian
 
@@ -148,9 +140,6 @@ What should not be in design system
 * one offs
 * experiments
 * things which are specific to one product
-
-How is it organized?
-architecture
 
 
 # Brian Bos 12-12-25
