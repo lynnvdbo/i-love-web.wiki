@@ -1,9 +1,8 @@
 # Sprint planning - 01/12/25
 
-**Bedenk drie leervragen op basis van de stof van vandaag (waar wil je de komende tijd aan werken?)**
-1. Wat houd precies feedback en feedforward in?
-2. Wat is de 3 stappenplan voor JS?
-3. 
+**Bedenk leervragen op basis van de stof van vandaag (waar wil je de komende tijd aan werken?)**
+* Wat houd precies feedback en feedforward in?
+* Wat is de 3 stappenplan voor JS?
 
 **Welke JavaScript begrippen ui de vragenlijst van de Retrospect ken je nog niet, en ga je via de JS Fundametals deeltaak uitoefenen?**
 
@@ -21,8 +20,6 @@ De workshop van vandaag bestond uit 3 opdrachten:
  ⚠️ Voeg de DoD "Je hebt aan de hand van een user story en wireflow een interactie ontworpen" toe aan Portflow. Link bijvoorbeeld naar het issue met de userstory, de wireflow en breakdown. ✅
 
 # UI events - 08/12/25
-
-**Hoeveel van de experimenten heb je al gemaakt? Plan in je project board wanneer je andere experimenten gaat maken.**
 
 **Bedenk in de trein welke UI event je kan toepassen in de opdracht van de opdrachtgever. Schrijf hiervoor een user story op je project.**
 
@@ -65,14 +62,10 @@ De workshop van vandaag bestond uit 3 opdrachten:
 
 # Navigeren en labels - 15/12/25
 
-**Stel jezelf 3 studievragen over navigeren en labels.**
- 1.
- 2.
- 3.
-(studievragen zijn moeilijke proefwerkvragen die je na vandaag zou kan beantwoorden)
+https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/navigeren-en-labels.md
 
-Wat heb je geleerd van de "Opdracht User test bespreken? Verwerk de feebdack in je issue.
- 
+
+
 
 
 
