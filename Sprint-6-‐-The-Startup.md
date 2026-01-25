@@ -2,14 +2,59 @@
 
 **Wat zijn de goede voornemens voor dit jaar?**
 
-Meer uren maken thuis.
+* Minder uitstellen van mijn werk 
+* Vaker feedback vragen op mijn werk.
 
-**Nieuwe technieken uitproberen?**
+# Code/Design Review - 09/01/26
+
+[Feedback gegeven](https://github.com/MaartentePoele/the-startup-responsive-interactive-website/issues/3)
+
+[Feedback gekregen](https://github.com/lynnvdbo/the-startup-responsive-interactive-website/issues/6)
+
+**Welke CSS tip uit de video over 'better responsive webdesign' ga je toepassen in je project?**
+
+[Responsive images](https://www.youtube.com/watch?v=2IV08sP9m3U)
+
+[Nav bar that actually works for everyone](https://www.youtube.com/watch?v=m7YDWNz65iI)
+
+# Checkout - 12/01/26
+
+**Welke Dod kan je al toevoegen aan je Portflow?**
+
+> Er is een volledige debriefing geschreven voor de opdrachtgever en de feedback van de opdrachtgever op de debriefing is gedocumenteerd in een issue en verwerkt
 
 
+# Animatie ontwerpen - 14/01/26
+
+[12 Disney Animation Principes](https://www.youtube.com/watch?v=uDqjIdI4bF4&list=PL-bOh8btec4CXd2ya1NmSKpi92U_l6ZJd&index=16)
+
+Bronnen:
+
+https://medium.com/@ruthiran_b/disneys-motion-principles-in-designing-interface-animations-9ac7707a2b43
+
+https://valhead.com/2016/12/08/sketching-interface-animations-an-interview-with-eva-lotta-lamm/
+
+https://cubic-bezier.com/#.17,.67,.83,.67
+
+https://www.interaction-design.org/literature/article/ui-animation-how-to-apply-disney-s-12-principles-of-animation-to-ui-design
+
+# User test - 16/01/26
+
+**In sprint 5 heb ik al de vragen "wat ging goed bij de User Test en wat zou je de volgende keer beter doen?" Wat ging er nu deze keer beter?**
+
+De vorige keer vond ik het nog wel lastig om mijn mond te houden terwijl de User aan het testen was, maar nu ging dat wel beter en liet ik hem zijn gang gaan en hij sprak ook uit wat hij dacht en deed.
+
+Als feedback heb ik de volgende puntjes gekregen
+
+* voeg een [label](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/navigeren-en-labels.md) toe aan het hamburgermenu. Het is namelijk niet voor iedereen vanzelfsprekend dat de drie streepjes een menu betekent.
+
+* zorg ervoor dat wanneer heb hambrugermenu is uitgeklapt je niet kan scrollen
+
+* kruisje plaatsen als het hamburgermenu is uitgeklapt, zo is het duidelijk dat je het kan sluiten
+
+Ik heb ze allemaal kunnen oplossen
 
 # Vragenlijst zelftest 23-01-26
-
 
 <img width="555" height="333" alt="afbeelding" src="https://github.com/user-attachments/assets/2c8487ae-a1df-4f52-9e23-fe618b6a0bdc" />
 
