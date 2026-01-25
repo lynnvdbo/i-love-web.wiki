@@ -37,7 +37,7 @@ Daarbij benoemde hij wat punten:
 
 # Trystian Offerman 21-11-25
 
-Desgin System - Decathlon
+Desgin System - [Decathlon](https://www.decathlon.nl/?utm_source=google&utm_medium=cpc&utm_campaign=nl_t-perf_ct-search_n-merknaam_ts-bra_f-cv_o-conv_pt-pb_&utm_agid=141568569039&utm_term=decathlon&gad_source=1&gad_campaignid=18575343521&gclid=Cj0KCQiAm9fLBhCQARIsAJoNOcs7buFRgFS1uHtsznzqlS_KsU-Auljt9OdCk0j0x1Iy7uzEwVF6WkUaApfYEALw_wcB)
 
 Staff engineer bij decathlon
 actief in 79 landen
@@ -224,11 +224,27 @@ daarom ook toe te passen op apps, documenten, games, informatiezuilen etc etc.
 
 
 
-# Marcel FLeuren 16-01-25
+# Marcel Fleuren 16-01-25
 
-GlowlyBits
+[GlowlyBits](https://glowlybits.nl/)
+
+- Full stack development voor startups, scaleups
+- Coach agile development 
+- Fractional CTO voor early stages founders
 
 > "Beste code is code die je niet misschien nooit hoeft te schrijven"
+
+Probleemoplosser met productverantwoordelijk
+
+- Website gebouwd reheasle
+- North star matrix - Soort stip dat op de horizon staat en dat is je doel waar je heen wilt
+- Mijn code moet waarde toevoegen
+- AWS systeem
+
+Managing Uncertainly & Complexity
+
+![IMG_1229](https://github.com/user-attachments/assets/624fec4b-0245-4b5b-b375-8371e474eb51)
+
 
 
 
