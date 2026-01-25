@@ -39,18 +39,18 @@ Daarbij benoemde hij wat punten:
 
 Desgin System - [Decathlon](https://www.decathlon.nl/?utm_source=google&utm_medium=cpc&utm_campaign=nl_t-perf_ct-search_n-merknaam_ts-bra_f-cv_o-conv_pt-pb_&utm_agid=141568569039&utm_term=decathlon&gad_source=1&gad_campaignid=18575343521&gclid=Cj0KCQiAm9fLBhCQARIsAJoNOcs7buFRgFS1uHtsznzqlS_KsU-Auljt9OdCk0j0x1Iy7uzEwVF6WkUaApfYEALw_wcB)
 
-Staff engineer bij decathlon
-actief in 79 landen
-vooral gericht op e-commerce en data
+- Staff engineer bij decathlon
+- Actief in 79 landen
+- Vooral gericht op e-commerce en data
 
-upperfunnnel alles tot de checkout
+**upperfunnnel alles tot de checkout**
 -homepage
 search
 listpage
 productpagina
 
 
-lower funnel als je betaalt inloggen
+**lower funnel als je betaalt inloggen**
 - basket
 - checkout
 - login
@@ -63,24 +63,19 @@ recommendations product api catalog search and ranking seo adn more
 
 **Product page team**
 
-engineering manager product manager
+- engineering manager product manager
+- designer 2x contente design ux design
+- fronted engineers 6x
 
-designer 2x contente design ux design
+**fronted stack upper** 
+- NEXT.js. - next is a react framework fot building full stack weg applications
+- React
+- TS
+- The stack (FE)
 
-fronted engineers 6x
-
-fronted stack upper 
-NEXT.js. - next is a react framework fot building full stack weg applications
-React
-TS
-The stack (FE)
-
-backhand 
-NODE
-JS
-
-alles zit in een repository
-a deploy ever day to all countries
+**backhand** 
+- NODE
+- JS
 
 
 **what about design system**
@@ -88,26 +83,19 @@ a deploy ever day to all countries
 is een centrale plaats waar je design voor bedrijf regelt en waar je code standaard weglegd voor constantie
  
 
-hun design system 
-Vitamin Play
+Hun design system is Vitamin Play
 
-slogan - experience to move people trougth the wonder of psort enable by vitamine play
-
-
-color
-typography
-spacing
+Slogan
+> experience to move people trougth the wonder of psort enable by vitamine play
 
 
-
-
-design token voorbeelden
+Design token voorbeelden
 * #3643ba
 * cobait-500
 * --vp-semantic-color-content-brand
 
 
-design and engineering speak the same language
+1. design and engineering speak the same language
 
 
 design tokens
@@ -143,7 +131,6 @@ foundation
 componenten
 * button 
 * accordian
-* ...
 
 Make sure your components are:
 * composable
@@ -168,7 +155,7 @@ architecture
 
 # Brian Bos 12-12-25
 
-Brian Bos gaf een presentatie over digitale toegankelijkheid. Hij is werkzaam bij Accessibility.nl dat onderdeel van Bartimeus is.
+Brian Bos gaf een presentatie over digitale toegankelijkheid. Hij is werkzaam bij [Accessibility](https://www.accessibility.nl/) dat onderdeel van [Bartimeus](https://bartimeus.nl/) is.
 
 Je kan niet alles automatisch testen
 
@@ -199,10 +186,7 @@ in mensentaal: "alles wat je met vormgeven duidelijk maakt moet je ook in code o
 4.1.2 - eist naam en rol
 in mensentaal: ""
 
-
-
-NO ARIA is better than BAD ARIA
-
+> NO ARIA is better than BAD ARIA
 
 
 html role="presentation"
