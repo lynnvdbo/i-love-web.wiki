@@ -2,8 +2,9 @@
 
 **Wat zijn de goede voornemens voor dit jaar?**
 
-* Minder uitstellen van mijn werk 
+* Minder uitstellen van mijn werk, zoals de checkouts meteen dezelfde dag doen
 * Vaker feedback vragen op mijn werk.
+
 
 # Code/Design Review - 09/01/26
 
@@ -53,6 +54,17 @@ Als feedback heb ik de volgende puntjes gekregen
 * kruisje plaatsen als het hamburgermenu is uitgeklapt, zo is het duidelijk dat je het kan sluiten
 
 Ik heb ze allemaal kunnen oplossen
+
+
+# Code Conventies 19-01-26
+
+**Met welke code conventies heb je nog moeite mee? Hoe komt dat?**
+
+Ik heb er geen moeite mee met mijn code nesten, maar tijdens het nog een keer checken kwam ik er achter dat ik bij het stukje code over mijn footer nog niet alles goed genest had. Dus dat heb ik gelijk goed veranderd en is alles genest.
+
+**Welke code vond jij tijdens een code review van iemand anders prettig lezen? Weet je nog waar dat door kwam**
+
+Ik zou niet nu wat kunnen bedenken, maar ik vind het altijd wel fijn als ze goed de [ademruimte](https://github.com/fdnd-task/the-client-website/blob/main/docs/code-conventies.md#geef-je-html-ademruimte)gebruiken en niet teveel code dicht op elkaar zetten.
 
 # Vragenlijst zelftest 23-01-26
 
