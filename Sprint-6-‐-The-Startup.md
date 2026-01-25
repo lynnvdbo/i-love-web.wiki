@@ -12,6 +12,8 @@
 
 [Feedback gekregen](https://github.com/lynnvdbo/the-startup-responsive-interactive-website/issues/6)
 
+[5 CSS Tips & Tricks for better Responsive Web Design]( https://github.com/lynnvdbo/i-love-web/wiki/5-CSS-Tips-&-Tricks-for-better-Responsive-Web-Design)
+
 **Welke CSS tip uit de video over 'better responsive webdesign' ga je toepassen in je project?**
 
 [Responsive images](https://www.youtube.com/watch?v=2IV08sP9m3U)
