@@ -224,6 +224,14 @@ daarom ook toe te passen op apps, documenten, games, informatiezuilen etc etc.
 
 
 
+# Marcel FLeuren 16-01-25
+
+GlowlyBits
+
+> "Beste code is code die je niet misschien nooit hoeft te schrijven"
+
+
+
 
 
 
