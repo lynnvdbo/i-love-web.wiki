@@ -64,7 +64,7 @@ Ik heb er geen moeite mee met mijn code nesten, maar tijdens het nog een keer ch
 
 **Welke code vond jij tijdens een code review van iemand anders prettig lezen? Weet je nog waar dat door kwam**
 
-Ik zou niet nu wat kunnen bedenken, maar ik vind het altijd wel fijn als ze goed de [ademruimte](https://github.com/fdnd-task/the-client-website/blob/main/docs/code-conventies.md#geef-je-html-ademruimte)gebruiken en niet teveel code dicht op elkaar zetten.
+Ik zou niet nu wat kunnen bedenken, maar ik vind het altijd wel fijn als ze goed de [ademruimte](https://github.com/fdnd-task/the-client-website/blob/main/docs/code-conventies.md#geef-je-html-ademruimte) gebruiken en niet teveel code dicht op elkaar zetten.
 
 # Vragenlijst zelftest 23-01-26
 
