@@ -60,7 +60,7 @@ Ik heb ze allemaal kunnen oplossen
 
 **Met welke code conventies heb je nog moeite mee? Hoe komt dat?**
 
-Ik heb er geen moeite mee met mijn code nesten, maar tijdens het nog een keer checken kwam ik er achter dat ik bij het stukje code over mijn footer nog niet alles goed genest had. Dus dat heb ik gelijk goed veranderd en is alles genest.
+Ik heb er geen moeite mee met mijn code nesten, maar tijdens het nog een keer checken kwam ik er achter dat ik bij het stukje code over mijn [footer](https://github.com/lynnvdbo/the-startup-responsive-interactive-website/commit/fc2bea2addc40096fb4e6a07f7039a02698237ad) nog niet alles goed genest had. Dus dat heb ik gelijk goed veranderd en is alles genest.
 
 **Welke code vond jij tijdens een code review van iemand anders prettig lezen? Weet je nog waar dat door kwam**
 
