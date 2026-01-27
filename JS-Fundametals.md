@@ -255,8 +255,6 @@ In this chapter, we'll learn how to ask our program some basic questions, such a
 
 Voorbeeld som:
 
-<img width="496" height="599" alt="Scherm­afbeelding 2026-01-27 om 21 02 10" src="https://github.com/user-attachments/assets/1bfe397d-b106-40e7-a4ae-1feefcb0102f" />
-
-
+<img width="494" height="628" alt="Scherm­afbeelding 2026-01-27 om 21 03 32" src="https://github.com/user-attachments/assets/1dd89675-d079-4d6e-bd2f-f43091935aeb" />
 
 
