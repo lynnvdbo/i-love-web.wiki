@@ -262,3 +262,10 @@ Voorbeeld som:
 <img width="1088" height="781" alt="Scherm­afbeelding 2026-01-27 om 21 10 22" src="https://github.com/user-attachments/assets/35951c0d-5364-430a-ac6a-cc4de7c002d9" />
 
 
+# Equality comparison
+
+<img width="764" height="583" alt="Scherm­afbeelding 2026-01-27 om 21 16 54" src="https://github.com/user-attachments/assets/b07968c9-f640-4950-809c-6168415bda80" />
+
+<img width="781" height="470" alt="Scherm­afbeelding 2026-01-27 om 21 17 41" src="https://github.com/user-attachments/assets/ecd59624-bd8e-422b-8bc2-ed92b977b9b9" />
+
+
