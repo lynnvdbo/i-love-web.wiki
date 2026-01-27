@@ -225,3 +225,34 @@ RECAP
 * Work with strings
 
 
+# Booleans
+
+<img width="763" height="714" alt="Scherm­afbeelding 2026-01-27 om 20 41 38" src="https://github.com/user-attachments/assets/aecd328a-4429-4729-9c4c-b5d605feab5e" />
+
+# Comparison Operators
+
+In this chapter, we'll learn how to ask our program some basic questions, such as:
+
+*     Is the age of the user 18?
+*     Is the age strictly greater than 18?
+*     Is the age greater than or equal to 18?
+*     Is the age less than 18?
+
+**Strictly greater than**
+<img width="741" height="746" alt="Scherm­afbeelding 2026-01-27 om 20 47 58" src="https://github.com/user-attachments/assets/9c9d9fc0-045f-4900-bfbb-90d017a06412" />
+
+**Greater than or equal**
+<img width="804" height="388" alt="Scherm­afbeelding 2026-01-27 om 20 49 01" src="https://github.com/user-attachments/assets/7e7a928c-98f6-46ad-8b50-90c0ecd374e7" />
+
+**Strictly less than**
+<img width="769" height="286" alt="Scherm­afbeelding 2026-01-27 om 20 49 31" src="https://github.com/user-attachments/assets/2524c551-276b-4ff8-83e3-66abcacb9750" />
+
+**Less than or equal**
+<img width="725" height="140" alt="Scherm­afbeelding 2026-01-27 om 20 50 05" src="https://github.com/user-attachments/assets/ef17035e-c6f5-4f85-a109-18e0f48d650d" />
+
+# Chapter Recap
+<img width="731" height="441" alt="Scherm­afbeelding 2026-01-27 om 20 51 54" src="https://github.com/user-attachments/assets/2464628f-6811-4339-8f4c-cd41bf28596b" />
+
+
+
+
