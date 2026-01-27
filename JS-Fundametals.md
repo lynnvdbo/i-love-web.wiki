@@ -253,6 +253,9 @@ In this chapter, we'll learn how to ask our program some basic questions, such a
 # Chapter Recap
 <img width="731" height="441" alt="Scherm­afbeelding 2026-01-27 om 20 51 54" src="https://github.com/user-attachments/assets/2464628f-6811-4339-8f4c-cd41bf28596b" />
 
+Voorbeeld som:
+<img width="496" height="599" alt="Scherm­afbeelding 2026-01-27 om 21 02 10" src="https://github.com/user-attachments/assets/1bfe397d-b106-40e7-a4ae-1feefcb0102f" />
+
 
 
 
