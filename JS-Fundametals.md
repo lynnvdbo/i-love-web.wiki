@@ -257,4 +257,8 @@ Voorbeeld som:
 
 <img width="494" height="628" alt="Scherm­afbeelding 2026-01-27 om 21 03 32" src="https://github.com/user-attachments/assets/1dd89675-d079-4d6e-bd2f-f43091935aeb" />
 
+<img width="782" height="518" alt="Scherm­afbeelding 2026-01-27 om 21 09 57" src="https://github.com/user-attachments/assets/2793c14b-e39c-4f74-b404-7f854f1118cd" />
+
+<img width="1088" height="781" alt="Scherm­afbeelding 2026-01-27 om 21 10 22" src="https://github.com/user-attachments/assets/35951c0d-5364-430a-ac6a-cc4de7c002d9" />
+
 
