@@ -268,4 +268,20 @@ Voorbeeld som:
 
 <img width="781" height="470" alt="Scherm­afbeelding 2026-01-27 om 21 17 41" src="https://github.com/user-attachments/assets/ecd59624-bd8e-422b-8bc2-ed92b977b9b9" />
 
+# Chapter Recap
+
+<img width="741" height="598" alt="Scherm­afbeelding 2026-01-28 om 20 50 26" src="https://github.com/user-attachments/assets/21df0bc1-0b4d-4975-952e-bee75472531a" />
+
+# Intro 'If Conditions'
+<img width="753" height="543" alt="Scherm­afbeelding 2026-01-28 om 20 51 38" src="https://github.com/user-attachments/assets/55f0f143-b7f1-4daf-a2b7-19fe58e99c61" />
+
+<img width="748" height="709" alt="Scherm­afbeelding 2026-01-28 om 20 52 25" src="https://github.com/user-attachments/assets/0875b7e2-0b77-49bd-ae09-b9de60727625" />
+
+<img width="744" height="320" alt="Scherm­afbeelding 2026-01-28 om 20 52 35" src="https://github.com/user-attachments/assets/141616cb-f8d4-468c-9290-d1d58c369855" />
+
+Voorbeeld som:
+<img width="858" height="545" alt="Scherm­afbeelding 2026-01-28 om 20 53 13" src="https://github.com/user-attachments/assets/8fce73cb-a776-4514-a547-7a483a2ee2bd" />
+
+
+
 
