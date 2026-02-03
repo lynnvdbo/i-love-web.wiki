@@ -27,6 +27,17 @@ Zolang ik weet heb ik geen filters gebruikt.
 
 Bronnen:
 
+https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+
+https://directus.io/docs/guides/connect/query-parameters
+
+https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
+
+https://liquidjs.com/tutorials/intro-to-liquid.html
+
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction
+
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Introduction
 
 
 
