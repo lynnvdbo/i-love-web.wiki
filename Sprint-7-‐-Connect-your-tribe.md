@@ -39,5 +39,15 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Introduction
 
+# Mini Quiz - 04/02/26
+
+**Hoe zou je liquid beschrijven?**
+
+
+
+**Wat kunj e?**
+
+
+
 
 
