@@ -48,6 +48,12 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 **Wat kunj e?**
 
 
+# Checkout - 09/02/26
+
+https://directus.io/docs/guides/connect/filter-rules
+https://directus.io/docs/guides/connect/query-parameters#search
+
+
 
 
 
