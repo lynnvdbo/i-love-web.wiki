@@ -50,6 +50,8 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 
 # Checkout - 09/02/26
 
+https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/squad-page-ontwerpen.md
+
 https://directus.io/docs/guides/connect/filter-rules
 https://directus.io/docs/guides/connect/query-parameters#search
 
