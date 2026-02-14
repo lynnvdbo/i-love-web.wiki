@@ -58,11 +58,11 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 **Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt?
 Kon dat vorige semester wel?**
 
-**Wat doet JSON.parse()?
+**Wat doet JSON.parse()?**
 
 # Checkout - 09/02/26
 
-**Neem belangrijke bronnen van vandaag voer in je learning journal, deze ga je nog vaker nodig hebben!
+**Neem belangrijke bronnen van vandaag voer in je learning journal, deze ga je nog vaker nodig hebben!**
 
 **Noteer de filters op de APi voor later...**
 
@@ -71,6 +71,27 @@ https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/squad-
 https://directus.io/docs/guides/connect/filter-rules
 
 https://directus.io/docs/guides/connect/query-parameters#search
+
+# Mini quiz 11/02/26
+
+**Wat is een query parameter?**
+
+**Op wat voor soort data kun je for loops gebruiken?**
+
+**Welke Liquid tag kan je inmiddels?**
+
+**Welke Liquid filters heb je al gebruikt?**
+
+**Welke Liquid tag kan je inmiddels?**
+
+**Wat versta je jij onder URL design, en nette URLs??**
+
+**Wat vind jij lelijke URLs?**
+
+
+
+
+
 
 
 
