@@ -76,6 +76,15 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 **Wat is een query parameter?**
 
+Een query parameter is een onderdeel van een URL, beginnend na een vraagteken (
+?), dat extra informatie aan een server doorgeeft om webpagina-inhoud te filteren, sorteren of definiëren. 
+
+Voorbeeld -> 
+
+?filter[fav_animal}=Lente
+
+https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
+
 **Op wat voor soort data kun je for loops gebruiken?**
 
 **Welke Liquid tag kan je inmiddels?**
