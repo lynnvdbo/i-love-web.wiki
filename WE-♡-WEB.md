@@ -197,7 +197,7 @@ daarom ook toe te passen op apps, documenten, games, informatiezuilen etc etc.
 
 
 
-# Marcel Fleuren 16-01-25
+# Marcel Fleuren 16-01-26
 
 [GlowlyBits](https://glowlybits.nl/)
 
@@ -219,10 +219,15 @@ Managing Uncertainly & Complexity
 ![IMG_1229](https://github.com/user-attachments/assets/624fec4b-0245-4b5b-b375-8371e474eb51)
 
 
+# Susane Lau 13-02-26
+van Campspace, over server-side rendering.
 
+Where do i got my dat from?
+* array
+* database
+* JSON api elasicsearch
 
-
-
+liquid - twig
 
 
 
