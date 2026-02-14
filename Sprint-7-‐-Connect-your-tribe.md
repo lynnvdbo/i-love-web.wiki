@@ -93,9 +93,10 @@ https://directus.io/docs/guides/connect/query-parameters#search
 **Wat heb je geleerd tijdens deze code review? Het kan zowe door code van iemand adners die jij hebt gereviewd of door de feedback die je hebt ontvangen**
 
 **Hoe is het om volgende week opnieuw te beginnen met een  gezamelijke squadpage?**
+Wel weer even wennen, want je gaat natuurlijk in een reposetory werken met zijn allen.
 
 **Wat wil je graag meenemen uit jouw huidige squadpage? Waar ben je trots op?**
-
+Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde dieren emoji klikt je dan de mensen ziet die die emoji hebben gekozen.
 
 
 
