@@ -41,14 +41,30 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 
 # Mini Quiz - 04/02/26
 
-**Hoe zou je liquid beschrijven?**
+**Hoe zou je Liquid beschrijven?**
 
+**Wat kun je met Liquid filters doen?**
 
+**Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?**
 
-**Wat kunj e?**
+**Waar wordt Liquid code uitgevoerd?**
 
+**Waar wordt HTML uitgevoerd?**
+
+**Wat is en route?**
+
+**Wat hebben routes met bestandsnamen te maken?**
+
+**Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt?
+Kon dat vorige semester wel?**
+
+**Wat doet JSON.parse()?
 
 # Checkout - 09/02/26
+
+**Neem belangrijke bronnen van vandaag voer in je learning journal, deze ga je nog vaker nodig hebben!
+
+**Noteer de filters op de APi voor later...**
 
 https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/squad-page-ontwerpen.md
 
