@@ -88,6 +88,15 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 **Wat vind jij lelijke URLs?**
 
+# Kill your darlings 13/02/26
+
+**Wat heb je geleerd tijdens deze code review? Het kan zowe door code van iemand adners die jij hebt gereviewd of door de feedback die je hebt ontvangen**
+
+**Hoe is het om volgende week opnieuw te beginnen met een  gezamelijke squadpage?**
+
+**Wat wil je graag meenemen uit jouw huidige squadpage? Waar ben je trots op?**
+
+
 
 
 
