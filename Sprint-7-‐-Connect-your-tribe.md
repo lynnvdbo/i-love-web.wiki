@@ -52,7 +52,6 @@ Soort HTLM, maar dan net wat anders
 
 **Wat kun je met Liquid filters doen?**
 
-
 **Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?**
 
 **Waar wordt Liquid code uitgevoerd?**
@@ -67,6 +66,19 @@ Soort HTLM, maar dan net wat anders
 Kon dat vorige semester wel?**
 
 **Wat doet JSON.parse()?**
+
+Bronnen:
+
+[The Liquid Template Language](https://liquidjs.com/tutorials/intro-to-liquid.html)
+
+[Liquid Filters](https://liquidjs.com/filters/overview.html)
+
+[Liquid Tags](https://liquidjs.com/tags/overview.html)
+
+[Liquid If](https://liquidjs.com/tags/if.html)
+
+[Liquid For](https://liquidjs.com/tags/for.html)
+
 
 # Checkout - 09/02/26
 
