@@ -2,28 +2,33 @@
 
 **Hoe link je bestanden vanuit je public map?**
 
+Met / kan je bestanden linken. En acher / het de bestandsnaam
 
 **Wanneer moet je je server herstarten?**
 
+Als je wat hebt aangepast in `server.js`
 
 **Wat moet je doen om je server te herstarten?**
 
+`control c` in terminal om server te stoppen en dan `npm start` om het weer op te starten
+
 **Heb je syntax highlighting voor liquid code staan?**
 
+Ik denk het niet
 
 **Hoe open je de terminal met je keyboard?**
 
-control +, en je kan het ook rechtsboven bij de 4 icoontjes de tweede van links aanklikken.
+`control +`, en je kan het ook rechtsboven bij de 4 icoontjes de tweede van links aanklikken.
 
 <img width="133" height="43" alt="Scherm­afbeelding 2026-02-02 om 13 05 02" src="https://github.com/user-attachments/assets/3820c7f4-2b44-4117-92a6-700ddb034258" />
 
 **Wat staat er in de node_modules map?**
 
-Mapjes met heel veel mapjes en informatie die ik niet snap.
+Mapjes met heel veel mapjes en informatie die ik niet begrijp
 
 **Welke liquid filters heb je al gebruikt?**
 
-Zolang ik weet heb ik geen filters gebruikt.
+Zolang ik weet heb ik nog geen filters gebruikt
 
 Bronnen:
 
@@ -99,12 +104,16 @@ https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
 
 # Kill your darlings 13/02/26
 
-**Wat heb je geleerd tijdens deze code review? Het kan zowe door code van iemand adners die jij hebt gereviewd of door de feedback die je hebt ontvangen**
+**Wat heb je geleerd tijdens deze code review? Het kan zowel door code van iemand anders die jij hebt gereviewd of door de feedback die je hebt ontvangen**
+
+Ik was even vergeten dat je voor en navigatie je een `<nav>` kan gebruiken en met daarin in `<ul>` tjes en` <li>` tjes
 
 **Hoe is het om volgende week opnieuw te beginnen met een  gezamelijke squadpage?**
+
 Wel weer even wennen, want je gaat natuurlijk in een reposetory werken met zijn allen.
 
 **Wat wil je graag meenemen uit jouw huidige squadpage? Waar ben je trots op?**
+
 Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde dieren emoji klikt je dan de mensen ziet die die emoji hebben gekozen.
 
 
