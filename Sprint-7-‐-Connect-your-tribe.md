@@ -121,7 +121,8 @@ https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
 
 **Wat heb je geleerd tijdens deze code review? Het kan zowel door code van iemand anders die jij hebt gereviewd of door de feedback die je hebt ontvangen**
 
-Ik was even vergeten dat je voor en navigatie je een `<nav>` kan gebruiken en met daarin in `<ul>` tjes en` <li>` tjes
+Ik was even vergeten dat je voor en navigatie je een `<nav>` kan gebruiken en met daarin in `<ul>` tjes en` <li>` tjes.
+En een belangrijke was goed feedback en feedforward toe te passen op je website
 
 **Hoe is het om volgende week opnieuw te beginnen met een  gezamelijke squadpage?**
 
