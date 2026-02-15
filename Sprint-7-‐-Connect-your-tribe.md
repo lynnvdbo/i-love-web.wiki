@@ -48,7 +48,10 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 
 **Hoe zou je Liquid beschrijven?**
 
+Soort HTLM, maar dan net wat anders
+
 **Wat kun je met Liquid filters doen?**
+
 
 **Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?**
 
