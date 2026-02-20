@@ -135,6 +135,10 @@ Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde 
 
 # Vragenlijst zelftest 20-02-26
 
+<img width="555" height="333" alt="Scherm_afbeelding 2026-02-20 om 12 22 49" src="https://github.com/user-attachments/assets/5fbe0455-d0b5-46a9-9a2e-5e5bf74d3273" />
+
+
+
 
 
 
