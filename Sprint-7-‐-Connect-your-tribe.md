@@ -133,6 +133,9 @@ Wel weer even wennen, want je gaat natuurlijk in een reposetory werken met zijn 
 Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde dieren emoji klikt je dan de mensen ziet die die emoji hebben gekozen.
 
 
+# Vragenlijst zelftest 20-02-26
+
+
 
 
 
