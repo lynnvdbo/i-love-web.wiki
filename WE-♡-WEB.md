@@ -227,7 +227,10 @@ Where do i got my dat from?
 * database
 * JSON api elasicsearch
 
-liquid - twig
+Ze werken met Twig als template engine.
+
+DRY-principe: Don’t Repeat Yourself.
+
 
 
 
