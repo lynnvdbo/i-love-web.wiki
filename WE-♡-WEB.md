@@ -220,7 +220,7 @@ Managing Uncertainly & Complexity
 
 
 # Susane Lau 13-02-26
-van Campspace, over server-side rendering.
+van [Campspace](https://campspace.com/nl?gad_source=1&gad_campaignid=12372053273&gclid=CjwKCAiA-__MBhAKEiwASBmsBLgV3WKfAsomTZpprZy-IoX5wDNJW6_eI6lwBmq0Aw8Kei1rGF0QCBoCRh8QAvD_BwE), over server-side rendering.
 
 Where do i got my dat from?
 * array
