@@ -52,20 +52,32 @@ Soort HTLM, maar dan net wat anders
 
 **Wat kun je met Liquid filters doen?**
 
+Een variabele filteren dus bijvoorbeeld een woord hoofdletters maken met | uppercase
+
 **Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?**
 
+nope
+
 **Waar wordt Liquid code uitgevoerd?**
+
+in de server
 
 **Waar wordt HTML uitgevoerd?**
 
 **Wat is en route?**
 
+Doormiddel van een route ga je naar een andere pagina
+
 **Wat hebben routes met bestandsnamen te maken?**
+
+Je de juiste bestandsnaam koppelen zodat de route werkt, als het een ander naam heeft werkt hij niet
 
 **Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt?
 Kon dat vorige semester wel?**
 
 **Wat doet JSON.parse()?**
+
+Dat zet string om in een object
 
 Bronnen:
 
