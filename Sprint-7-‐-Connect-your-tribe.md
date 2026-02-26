@@ -119,15 +119,21 @@ https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
 
 **Op wat voor soort data kun je for loops gebruiken?**
 
+Voornameljik op lijsten/arrays. Dus als je meerdere dingen hebt, zoals studenten, squads of producten. Dan kan je met een loop alles laten zien zonder alles 1 voor 1 te typen. 
+
 **Welke Liquid tag kan je inmiddels?**
 
 **Welke Liquid filters heb je al gebruikt?**
 
-**Welke Liquid tag kan je inmiddels?**
+Alleen de | upcase
 
 **Wat versta je jij onder URL design, en nette URLs??**
 
+URL die je goed kan lezen en begrijpen -> /squad/1j
+
 **Wat vind jij lelijke URLs?**
+
+URLS die heel lang zijn en onduidelijk -> /squad?id=13&ref=abc&session=092
 
 # Kill your darlings 13/02/26
 
