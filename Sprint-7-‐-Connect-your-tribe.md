@@ -111,7 +111,7 @@ https://directus.io/docs/guides/connect/query-parameters#search
 Een query parameter is een onderdeel van een URL, beginnend na een vraagteken (
 ?), dat extra informatie aan een server doorgeeft om webpagina-inhoud te filteren, sorteren of definiëren. 
 
-Voorbeeld -> ?filter[fav_animal}=Lente
+Voorbeeld -> ` ?filter[fav_animal}=Lente`
 
 https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
 
@@ -127,7 +127,7 @@ Alleen de `| upcase`
 
 **Wat versta je jij onder URL design, en nette URLs??**
 
-URL die je goed kan lezen en begrijpen -> /squad/1j
+URL die je goed kan lezen en begrijpen -> `/squad/1j`
 
 **Wat vind jij lelijke URLs?**
 
