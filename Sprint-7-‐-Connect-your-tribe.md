@@ -60,7 +60,7 @@ nope
 
 **Waar wordt Liquid code uitgevoerd?**
 
-in de server
+in de `server`
 
 **Waar wordt HTML uitgevoerd?**
 
@@ -111,9 +111,7 @@ https://directus.io/docs/guides/connect/query-parameters#search
 Een query parameter is een onderdeel van een URL, beginnend na een vraagteken (
 ?), dat extra informatie aan een server doorgeeft om webpagina-inhoud te filteren, sorteren of definiëren. 
 
-Voorbeeld -> 
-
-?filter[fav_animal}=Lente
+Voorbeeld -> ?filter[fav_animal}=Lente
 
 https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
 
@@ -125,7 +123,7 @@ Voornameljik op lijsten/arrays. Dus als je meerdere dingen hebt, zoals studenten
 
 **Welke Liquid filters heb je al gebruikt?**
 
-Alleen de | upcase
+Alleen de `| upcase`
 
 **Wat versta je jij onder URL design, en nette URLs??**
 
