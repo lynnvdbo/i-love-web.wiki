@@ -232,6 +232,28 @@ Ze werken met Twig als template engine.
 DRY-principe: Don’t Repeat Yourself.
 
 
+# Robyn 06-03-26
+
+Werkende bij Q42
+
+
+
+Accessibility = enhancement
+
+Accessibility enhancet de ervaring voor iedereen
+* ervaring veel smoother
+* meer tijd om te laden
+* weet dat je kan sluiten
+
+responsive, accesssible performant adn progressively enchanced componenst & websites
+
+
+
+
+
+
+
+
 
 
 
