@@ -51,9 +51,11 @@ response
 
 **👉 Experiment 1: Ik wil alle studenten gesorteerd op name**
 
-
+https://fdnd.directus.app/items/person/?sort=name
 
 **👉 Experiment 2: Ik wil alle names van studenten die een name hebben die begint met de letter D**
+
+https://fdnd.directus.app/items/person/?sort=name&fields=*_istarts_with
 
 
 
