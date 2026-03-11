@@ -47,7 +47,7 @@ API- Application Programmes Interface
 request 
 response
 
-# Data filteren en template filters - 11/03/26
+# [Data filteren en template filters](https://github.com/fdnd-task/server-side-rendering-server-side-website/blob/main/docs/data-filtering-en-template-filters.md) - 11/03/26
 
 **👉 Experiment 1: Ik wil alle studenten gesorteerd op name**
 
@@ -55,11 +55,11 @@ response
 
 **👉 Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K**
 
-👉 Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld
+**👉 Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld**
 
-👉 Experiment 5: Ik wil alle names en birthdates van studenten met een birthdate in 2002
+**👉 Experiment 5: Ik wil alle names en birthdates van studenten met een birthdate in 2002**
 
-👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben
+**👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben**
 
 
 **BRONNEN**
