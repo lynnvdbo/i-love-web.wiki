@@ -55,11 +55,13 @@ https://fdnd.directus.app/items/person/?sort=name
 
 **👉 Experiment 2: Ik wil alle names van studenten die een name hebben die begint met de letter D**
 
-https://fdnd.directus.app/items/person/?sort=name&fields=*_istarts_with
+https://fdnd.directus.app/items/person/?filter[name][_istarts_with]=d
 
-
+door een i toe voor 'starts' toe te voegen [_istarts_with] pakt hij alle namen met de d maakt niet uit of het kleine of hoofdletters zijn 
 
 **👉 Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K**
+
+https://fdnd.directus.app/items/person/?filter[name][_istarts_with]=d
 
 **👉 Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld**
 
