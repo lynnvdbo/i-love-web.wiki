@@ -51,7 +51,11 @@ response
 
 **👉 Experiment 1: Ik wil alle studenten gesorteerd op name**
 
+
+
 **👉 Experiment 2: Ik wil alle names van studenten die een name hebben die begint met de letter D**
+
+
 
 **👉 Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K**
 
@@ -64,11 +68,15 @@ response
 
 **BRONNEN**
 
+https://shopify.github.io/liquid/
+
+https://liquidjs.com/filters/date.html
+
+https://liquidjs.com/filters/overview.html
+
 https://directus.io/docs/guides/connect/filter-rules
 
 https://directus.io/docs/guides/connect/query-parameters#search
-
-https://liquidjs.com/filters/date.html
 
 
 
