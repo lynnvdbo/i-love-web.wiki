@@ -61,9 +61,11 @@ door een i toe voor 'starts' toe te voegen [_istarts_with] pakt hij alle namen m
 
 **👉 Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K**
 
-https://fdnd.directus.app/items/person/?filter[name][_istarts_with]=d
+https://fdnd.directus.app/items/person?sort=name&filter[_or][0][name][_istarts_with]=d&filter[_or][1][name][_istarts_with]=k
 
 **👉 Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld**
+
+https://fdnd.directus.app/items/person?fields=name,birthdate&filter[birthdate][_nnull]=true
 
 **👉 Experiment 5: Ik wil alle names en birthdates van studenten met een birthdate in 2002**
 
