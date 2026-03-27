@@ -249,6 +249,24 @@ responsive, accesssible performant adn progressively enchanced componenst & webs
 
 
 
+# Bram Duvigneau 27-03-26
+
+robot hond
+mist ambitbie  van hond
+
+Een [LLM](https://www.sap.com/netherlands/resources/what-is-large-language-model) is getraind op wat er al is.
+
+> Een Large Language Model (LLM) is een geavanceerd AI-model dat is getraind op enorme hoeveelheden tekstdata om menselijke taal te begrijpen, verwerken en genereren. LLM's, zoals ChatGPT, gebruiken deep learning-architecturen (vaak Transformers) voor taken zoals samenvatten, vertalen, teksten schrijven en coderen
+
+Jij bent getraind op wat jij hebt gemaakt.
+
+
+
+
+
+
+
+
 
 
 
