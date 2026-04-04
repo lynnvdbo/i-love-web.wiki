@@ -1,4 +1,4 @@
-# Checkouit - 04/02/26
+# Checkuit - 04/02/26
 
 **Leg de termen voor de JavaScript Object Notation in eigen woorden uit**
 
