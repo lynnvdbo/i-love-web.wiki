@@ -2,33 +2,33 @@
 
 **Hoe link je bestanden vanuit je public map?**
 
-Met / kan je bestanden linken. En acher / het de bestandsnaam
+> Met / kan je bestanden linken. En acher / het de bestandsnaam
 
 **Wanneer moet je je server herstarten?**
 
-Als je wat hebt aangepast in `server.js`
+> Als je wat hebt aangepast in `server.js`
 
 **Wat moet je doen om je server te herstarten?**
 
-`control c` in terminal om server te stoppen en dan `npm start` om het weer op te starten
+> `control c` in terminal om server te stoppen en dan `npm start` om het weer op te starten
 
 **Heb je syntax highlighting voor liquid code staan?**
 
-Ik denk het niet
+> Ik denk het niet
 
 **Hoe open je de terminal met je keyboard?**
 
-`control +`, en je kan het ook rechtsboven bij de 4 icoontjes de tweede van links aanklikken.
+> `control +`, en je kan het ook rechtsboven bij de 4 icoontjes de tweede van links aanklikken.
 
-<img width="133" height="43" alt="Scherm­afbeelding 2026-02-02 om 13 05 02" src="https://github.com/user-attachments/assets/3820c7f4-2b44-4117-92a6-700ddb034258" />
+> <img width="133" height="43" alt="Scherm­afbeelding 2026-02-02 om 13 05 02" src="https://github.com/user-attachments/assets/3820c7f4-2b44-4117-92a6-700ddb034258" />
 
 **Wat staat er in de node_modules map?**
 
-Mapjes met heel veel mapjes en informatie die ik niet begrijp
+> Mapjes met heel veel mapjes en informatie die ik niet begrijp
 
 **Welke liquid filters heb je al gebruikt?**
 
-Zolang ik weet heb ik nog geen filters gebruikt
+> Zolang ik weet heb ik nog geen filters gebruikt
 
 Bronnen:
 
@@ -48,36 +48,36 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
  
 **Hoe zou je Liquid beschrijven?**
 
-Soort HTLM, maar dan net wat anders
+> Soort HTLM, maar dan net wat anders
 
 **Wat kun je met Liquid filters doen?**
 
-Een variabele filteren dus bijvoorbeeld een woord hoofdletters maken met | uppercase
+> Een variabele filteren dus bijvoorbeeld een woord hoofdletters maken met | uppercase
 
 **Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?**
 
-nope
+> nope
 
 **Waar wordt Liquid code uitgevoerd?**
 
-in de `server`
+> in de `server`
 
 **Waar wordt HTML uitgevoerd?**
 
 **Wat is en route?**
 
-Doormiddel van een route ga je naar een andere pagina
+> Doormiddel van een route ga je naar een andere pagina
 
 **Wat hebben routes met bestandsnamen te maken?**
 
-Je de juiste bestandsnaam koppelen zodat de route werkt, als het een ander naam heeft werkt hij niet
+> Je de juiste bestandsnaam koppelen zodat de route werkt, als het een ander naam heeft werkt hij niet
 
 **Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt?
 Kon dat vorige semester wel?**
 
 **Wat doet JSON.parse()?**
 
-Dat zet string om in een object
+> Dat zet string om in een object
 
 Bronnen:
 
@@ -108,45 +108,45 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 **Wat is een query parameter?**
 
-Een query parameter is een onderdeel van een URL, beginnend na een vraagteken (
-?), dat extra informatie aan een server doorgeeft om webpagina-inhoud te filteren, sorteren of definiëren. 
+> Een query parameter is een onderdeel van een URL, beginnend na een vraagteken (
+> ?), dat extra informatie aan een server doorgeeft om webpagina-inhoud te filteren, sorteren of definiëren. 
 
-Voorbeeld -> ` ?filter[fav_animal}=Lente`
+> Voorbeeld -> ` ?filter[fav_animal}=Lente`
 
-https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
+> https://fdnd.directus.app/items/person/?filter[bio][_contains]=frontend
 
 **Op wat voor soort data kun je for loops gebruiken?**
 
-Voornameljik op lijsten/arrays. Dus als je meerdere dingen hebt, zoals studenten, squads of producten. Dan kan je met een loop alles laten zien zonder alles 1 voor 1 te typen. 
+> Voornameljik op lijsten/arrays. Dus als je meerdere dingen hebt, zoals studenten, squads of producten. Dan kan je met een loop alles laten zien zonder alles 1 voor 1 te typen. 
 
 **Welke Liquid tag kan je inmiddels?**
 
 **Welke Liquid filters heb je al gebruikt?**
 
-Alleen de `| upcase`
+> Alleen de `| upcase`
 
 **Wat versta je jij onder URL design, en nette URLs??**
 
-URL die je goed kan lezen en begrijpen -> `/squad/1j`
+> URL die je goed kan lezen en begrijpen -> `/squad/1j`
 
 **Wat vind jij lelijke URLs?**
 
-URLS die heel lang zijn en onduidelijk -> /squad?id=13&ref=abc&session=092
+> URLS die heel lang zijn en onduidelijk -> /squad?id=13&ref=abc&session=092
 
 # Kill your darlings 13/02/26
 
 **Wat heb je geleerd tijdens deze code review? Het kan zowel door code van iemand anders die jij hebt gereviewd of door de feedback die je hebt ontvangen**
 
-Ik was even vergeten dat je voor en navigatie je een `<nav>` kan gebruiken en met daarin in `<ul>` tjes en` <li>` tjes.
-En een belangrijke was goed feedback en feedforward toe te passen op je website
+> Ik was even vergeten dat je voor en navigatie je een `<nav>` kan gebruiken en met daarin in `<ul>` tjes en` <li>` tjes.
+> En een belangrijke was goed feedback en feedforward toe te passen op je website
 
 **Hoe is het om volgende week opnieuw te beginnen met een  gezamelijke squadpage?**
 
-Wel weer even wennen, want je gaat natuurlijk in een reposetory werken met zijn allen.
+> Wel weer even wennen, want je gaat natuurlijk in een reposetory werken met zijn allen.
 
 **Wat wil je graag meenemen uit jouw huidige squadpage? Waar ben je trots op?**
 
-Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde dieren emoji klikt je dan de mensen ziet die die emoji hebben gekozen.
+> Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde dieren emoji klikt je dan de mensen ziet die die emoji hebben gekozen.
 
 
 # Vragenlijst zelftest 20-02-26
