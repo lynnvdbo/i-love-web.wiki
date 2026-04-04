@@ -114,8 +114,6 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 > Voornameljik op lijsten/arrays. Dus als je meerdere dingen hebt, zoals studenten, squads of producten. Dan kan je met een loop alles laten zien zonder alles 1 voor 1 te typen. 
 
-**Welke Liquid tag kan je inmiddels?**
-
 **Welke Liquid filters heb je al gebruikt?**
 
 > Alleen de `| upcase`
