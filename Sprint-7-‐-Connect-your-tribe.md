@@ -62,8 +62,6 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 
 > in de `server`
 
-**Waar wordt HTML uitgevoerd?**
-
 **Wat is en route?**
 
 > Doormiddel van een route ga je naar een andere pagina
@@ -71,9 +69,6 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server
 **Wat hebben routes met bestandsnamen te maken?**
 
 > Je de juiste bestandsnaam koppelen zodat de route werkt, als het een ander naam heeft werkt hij niet
-
-**Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt?
-Kon dat vorige semester wel?**
 
 **Wat doet JSON.parse()?**
 
