@@ -141,6 +141,15 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 > Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde dieren emoji klikt je dan de mensen ziet die die emoji hebben gekozen.
 
+# Checkout 18/02/26
+
+**Op welke momenten zou jij de stand-up willen inzetten? Waar helpt het bij?**
+
+> Ik zou de stand-up elke ochtend van een nieuwe werkdag in zetten. Het helpt elkaar nameljk om een overzicht te hebben hoever iedereen is en waar hij/zij zich mee bezig houdt de afgelopen dagen en wat er die dag gaat gebeuren. Zo houd iedereen zich elkaar op de hoogte en weet iedereen wat de status is.
+
+**Hoe ga je de squadpage presenteren vrijdag? Wat is jouw rol hierin?**
+
+Iedereen vertelt over zijn eigen stukje wat hij/zij gedaan heeft. Julian begint en vervolgens neem ik het over en vertel wat over het stukje waar je een commenet kan achter laten.
 
 # Vragenlijst zelftest 20-02-26
 
