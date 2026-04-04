@@ -149,7 +149,7 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 **Hoe ga je de squadpage presenteren vrijdag? Wat is jouw rol hierin?**
 
-Iedereen vertelt over zijn eigen stukje wat hij/zij gedaan heeft. Julian begint en vervolgens neem ik het over en vertel wat over het stukje waar je een commenet kan achter laten.
+> Iedereen vertelt over zijn eigen stukje wat hij/zij gedaan heeft. Julian begint en vervolgens neem ik het over en vertel wat over het stukje waar je een commenet kan achter laten.
 
 # Vragenlijst zelftest 20-02-26
 
