@@ -1,8 +1,9 @@
-# Checkout - 04/02/26
+# Checkout - 04/03/26
 
 **Leg de termen voor de JavaScript Object Notation in eigen woorden uit**
 
-> array = lijst met dingen bijv objecten
+array 
+> = lijst met dingen bijv objecten
 
 > : ‘’  ‘ {} / , [] in de array
 
@@ -43,6 +44,43 @@
 > request 
 > response
 
+
+# Checkout routing, request, response - 09/03/26
+
+**Waar leg jij de grens qua nette URL’s ontwerpen?**
+
+> Een URL moet net al te lang zijn en gewoon simpel, zodat iedereen het duidelijk kan lezen en dus geen gekke tekens ertussen.
+
+**Wat heeft het driestappenplan te maken met server-side rendering en callbacks?**
+
+> ?/?/??/
+
+**Welke van de drie manieren van routes aanmaken heb je al gebruikt?**
+
+> ?/?/??/
+
+**Wat zou je in jouw project nog anders dan HTML als response kunnen sturen?**
+
+> ?/?/??/
+
+**Wat moet een goede 404 pagina volgens jou bevatten?**
+
+> ?/?/??/
+
+**Welke bron ga je raadplegen om meer over regular expressions te leren?**
+
+> ?/?/??/
+
+
+# Checkout routing, request, response - 11/03/26
+
+Welke notatie gebruik jij om data op te halen uit Directus?
+
+Hoeveel experimenten met query parameters heb je gedaan?
+
+Hoeveel Liquid filters heb je al geprobeerd?
+
+
 # [Data filteren en template filters](https://github.com/fdnd-task/server-side-rendering-server-side-website/blob/main/docs/data-filtering-en-template-filters.md) - 11/03/26
 
 **👉 Experiment 1: Ik wil alle studenten gesorteerd op name**
@@ -74,6 +112,9 @@ https://liquidjs.com/filters/overview.html
 https://directus.io/docs/guides/connect/filter-rules
 
 https://directus.io/docs/guides/connect/query-parameters#search
+
+
+
 
 
 
