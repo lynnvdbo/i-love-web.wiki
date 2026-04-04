@@ -2,75 +2,66 @@
 
 **Leg de termen voor de JavaScript Object Notation in eigen woorden uit**
 
-array = lijst met dingen bijv objecten
+> array = lijst met dingen bijv objecten
 
-: ‘’  ‘ {} / , [] in de array
+> : ‘’  ‘ {} / , [] in de array
 
-key= voor de : “key
+> key= voor de : “key
 
-key zijn strings als je meer dan 1 woord hebt moet het tussen aanhalingstekent
+> key zijn strings als je meer dan 1 woord hebt moet het tussen aanhalingstekent
 
+> wat achter : staat is de value
 
-wat achter : staat is de value
+> key:””value”
 
-key:””value”
+> objecten herkennen aan curly braces {}
 
-objecten herkennen aan curly braces {}
+> value kan bepaalde waarde heben een data type zoals
+> string - tekst herken je aan aanhallingstekens
+> number - geen aanhalingstekens
+> boolean -  value in vorm van booleanse logica waar maar twee waarden mogelijk zijn → true of false
+> tweewaardig ding
+> null - geen info niet ingevuld verschil null en undefined is null lege veld en undefinds is wel gebuld
 
+> nested - in elkaar gezette data
+> arrays met objecten etc kan hele geneste structuur
 
-value kan bepaalde waarde heben een data type zoals
-string - tekst herken je aan aanhallingstekens
-number - geen aanhalingstekens
-boolean -  value in vorm van booleanse logica waar maar twee waarden mogelijk zijn → true of false
-tweewaardig ding
-null - geen info niet ingevuld verschil null en undefined is null lege veld en undefinds is wel gebuld
+> schema -  bschrijf strucur json document
 
+> parce - overzetten van string naar andere waarde
 
-nested - in elkaar gezette data
-arrays met objecten etc kan hele geneste structuur
+> interpreteren can een string als zijnde json en vertaal slag in maken
 
-schema -  bschrijf strucur json document
+> serialize - omgekeerd parcen van java wat je wilt surern naar databse meot je serialize een objetct van maken
 
-parce - overzetten van string naar andere waarde
+> encode - decode precies zelfde andere woorden
 
-interpreteren can een string als zijnde json en vertaal slag in maken
+> payload - je payload post request stuur je json meer naar server dat is je payload
 
-serialize - omgekeerd parcen van java wat je wilt surern naar databse meot je serialize een objetct van maken
+> API- Application Programmes Interface
 
-encode - decode precies zelfde andere woorden
-
-payload - je payload post request stuur je json meer naar server dat is je payload
-
-
-API- Application Programmes Interface
-
-request 
-response
+> request 
+> response
 
 # [Data filteren en template filters](https://github.com/fdnd-task/server-side-rendering-server-side-website/blob/main/docs/data-filtering-en-template-filters.md) - 11/03/26
 
 **👉 Experiment 1: Ik wil alle studenten gesorteerd op name**
 
-https://fdnd.directus.app/items/person/?sort=name
+> https://fdnd.directus.app/items/person/?sort=name
 
 **👉 Experiment 2: Ik wil alle names van studenten die een name hebben die begint met de letter D**
 
-https://fdnd.directus.app/items/person/?filter[name][_istarts_with]=d
+> https://fdnd.directus.app/items/person/?filter[name][_istarts_with]=d
 
-door een i toe voor 'starts' toe te voegen [_istarts_with] pakt hij alle namen met de d maakt niet uit of het kleine of hoofdletters zijn 
+> door een i toe voor 'starts' toe te voegen [_istarts_with] pakt hij alle namen met de d maakt niet uit of het kleine of hoofdletters zijn 
 
 **👉 Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K**
 
-https://fdnd.directus.app/items/person?sort=name&filter[_or][0][name][_istarts_with]=d&filter[_or][1][name][_istarts_with]=k
+> https://fdnd.directus.app/items/person?sort=name&filter[_or][0][name][_istarts_with]=d&filter[_or][1][name][_istarts_with]=k
 
 **👉 Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld**
 
-https://fdnd.directus.app/items/person?fields=name,birthdate&filter[birthdate][_nnull]=true
-
-**👉 Experiment 5: Ik wil alle names en birthdates van studenten met een birthdate in 2002**
-
-**👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben**
-
+> https://fdnd.directus.app/items/person?fields=name,birthdate&filter[birthdate][_nnull]=true
 
 **BRONNEN**
 
