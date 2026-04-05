@@ -133,39 +133,67 @@ ___________________________________________
 
 2. Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code 🥞
 
+> <img width="170" height="25" alt="Scherm­afbeelding 2026-04-05 om 21 38 59" src="https://github.com/user-attachments/assets/51d171d8-1685-4857-ba1b-7da3d28ff515" />
+
 3. Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is 🥞
 
-> met `control c` stop je het project en met `npm start` start je hem weer
+> met `control c` stop je het project en met `npm start` start je hem weer. Je moet hem altijd herstarten als je veranderingen in je `server.js `hebt gedaan,
 
 4. Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server 🤓🥞
+
+Ik weet wat concole.log doet maar vind het nog wel lastig wat je dan exact mot loggen
 
 > https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L157
 
 5. Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken 🤓 
 
 6. Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp 🥞
+ 
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L99-L112
 
-> 
+7. Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken 😅
 
-7. Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken 🤓
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L114-L127
 
-8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen 🤓
+8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen 😅
+
+> is dit het? https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L114-L127
 
 9. Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is 🤓
 
-10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints 🤓🥞
+> Met GET kan je de data ophalen en met POST kan je data gaat posten.
+
+> GET https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L195-L202
+
+> POST https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L182-L192
+
+10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints 🤓
+
+> dit? https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L88-L89
 
 11. Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen 🥞
 
-12. Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen 🥞
+> https://github.com/lynnvdbo/connect-your-tribe-squad-page/blob/cf2e728bff4fbc0ec6ec21c8b12e769ed75285d0/server.js#L85-L101
+
+12. Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen 🤓
+
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/tree/main/views
 
 13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials 🥞
 
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/tree/main/views/partials
+
 14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken 🥞
+
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/views/artikel.liquid#L46
 
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter 🤓
 
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view 😅🤓
+
+> Geen idee wat control flow in Liquid is
+
+> https://github.com/lynnvdbo/connect-your-tribe-squad-page/blob/cf2e728bff4fbc0ec6ec21c8b12e769ed75285d0/views/bijnaam.liquid#L37-L49
  
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript 😅🤓
 
