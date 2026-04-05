@@ -160,17 +160,11 @@ https://web.dev/articles/url-parts
 ![IMG_1953](https://github.com/user-attachments/assets/a74a9a95-7f35-4e61-8950-c5cbe5d7199e)
 ![IMG_1954](https://github.com/user-attachments/assets/7c4f378e-1e6c-4f27-909d-4887eecfab06)
 
-Neem een voorbeeld van een GET request en response uit je server.js file over in je learning journal en leg het uit.
-
-Neem een voorbeeld van een POST request en response uit je server.js file over in je learning journal en leg het uit.
-
-
 BRONNEN 
 
 https://expressjs.com/en/5x/api.html#app.post.method
 
 https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/user-generated-content.md#get-vs-post
-
 
 # Checkout 18/02/26
 
