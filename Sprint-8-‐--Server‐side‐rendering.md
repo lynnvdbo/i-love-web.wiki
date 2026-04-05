@@ -27,9 +27,9 @@
 
 `Keys:` "name", "opleiding", "leerjaar".
 
-`Values`: "Jasin", "Frontend Development", 1.
+`Values`: "Lynn", "Frontend Development", 1.
 
-`String:` "Jasin" en "Frontend Development".
+`String:` "Lynn" en "Frontend Development".
 
 `Number:` 1.
 
