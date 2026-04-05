@@ -6,31 +6,40 @@ ___________________________________________
 
 **Hoe lang deed je vandaag over een low-fi schets van de POST interactie?**
 
-> ???
-
+> Ik denk dat ik er ongeveer een halfuurtje voor nodig had
 
 **Hoe lang deed/doe je over de wireflow met breakdown van de interactie?**
 
-> ???
-
+> Daar deed ik wel langer over denk zo'n 1,5 uur
 
 **Hoe lang doe je over het bouwen van de funcionaliteit in HTML en Server-Side Rendering van de interactie?**
 
-> ???
+> Ik niet weten precies hoelang maar wel lang
 
 # Checkout Enhancement strategie(en) - 23/03/26
 
 **Welke enhancement strategie(en) zijn er, en welke heb je al toegepast in de deeltaak?**
 
-> ???
+Dit zijn de strategie(en). Ik heb er zelf tot nu toe nog niet eentje gebruikt.
+
+> 1. CSS Cascade
+
+> 2. Feature detection in CSS: @supports
+
+> 3. Media Queries in CSS: @media
+
+> 4. Feature detection in JS
+
+> 5. Verberg UI waar je JS voor nodig hebt, en toon deze met JS
+
+> 6. Gebruik binnen HTML zelf Progressive Enhancement
+
+> 7. Polyfills
 
 **Welk UI component ga je komende woensdag bespreken? En welke volgende week woensdag?**
 
-> ???
+> Komende woensdag wil ik de - Veelgestelde Vragen - bespreken en die week daarna wil ik de - Switch Control - bespreken
 
-**Onderzoek uit je project drie CSS technieken waar je over twijfelt met CanIUse**
-
-> ???
 
 # [Feature detection - Verschillende code strategieën](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements)
 
