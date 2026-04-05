@@ -147,6 +147,31 @@ https://web.dev/articles/url-parts
 
 > Ik ben wel trots op de filter bij je favoriete dier. Dat als je op een bepaalde dieren emoji klikt je dan de mensen ziet die die emoji hebben gekozen.
 
+
+# User Generated Content 16/02/26
+
+**Leg je tekening over HTTP en hoe de browser in jouw project werkt met Directus communiceert uit in je Learning Journal.**
+
+> De browser doet een GET request naar de server (server.js - node.js) vervolgens doet de server een GET request naar de database (directus.app). De database doet vervolgens een response terug naar de server en hij zet dan de data om in JSON. De server doet dan weer een response naar de browser en zet het om in HTML door naar de browser.
+
+> Bij -**server-side**- rendering gebeurt de fetch én de render op de server — de browser krijgt kant-en-klare HTML
+> Bij -**client-side**- rendering doet de browser zelf de fetch en de render via JavaScript
+
+![IMG_1953](https://github.com/user-attachments/assets/a74a9a95-7f35-4e61-8950-c5cbe5d7199e)
+![IMG_1954](https://github.com/user-attachments/assets/7c4f378e-1e6c-4f27-909d-4887eecfab06)
+
+Neem een voorbeeld van een GET request en response uit je server.js file over in je learning journal en leg het uit.
+
+Neem een voorbeeld van een POST request en response uit je server.js file over in je learning journal en leg het uit.
+
+
+BRONNEN 
+
+https://expressjs.com/en/5x/api.html#app.post.method
+
+https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/user-generated-content.md#get-vs-post
+
+
 # Checkout 18/02/26
 
 **Op welke momenten zou jij de stand-up willen inzetten? Waar helpt het bij?**
