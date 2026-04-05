@@ -41,7 +41,7 @@
 
 `Null:` null.
 
-### Hier wat aabntekeningen
+### Hier nog wat aantekeningen
 
 > array = lijst met dingen bijv objecten
 
