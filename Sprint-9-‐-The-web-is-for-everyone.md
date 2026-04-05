@@ -32,7 +32,7 @@ ___________________________________________
 
 > ???
 
-# Feature detection - Verschillende code strategieën 
+# [Feature detection - Verschillende code strategieën](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements)
 
 * [CSS Cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction)
 * [Feature detection in CSS: @supports](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports)
@@ -43,7 +43,6 @@ ___________________________________________
 * [Polyfills](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Page_structures/Polyfills)
 
 ![IMG_3069](https://github.com/user-attachments/assets/f02f0ba5-8026-48fa-9e4d-6c5b24e2d298)
-
 
 BRONNEN
 
