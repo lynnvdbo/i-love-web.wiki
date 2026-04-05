@@ -1,4 +1,49 @@
-# Checkouit - 16/03/26
+# Checkout POST interactie - 16/03/26
+
+### Leren plannen en uren inschatten: 
+
+___________________________________________
+
+**Hoe lang deed je vandaag over een low-fi schets van de POST interactie?**
+
+> ???
+
+
+**Hoe lang deed/doe je over de wireflow met breakdown van de interactie?**
+
+> ???
+
+
+**Hoe lang doe je over het bouwen van de funcionaliteit in HTML en Server-Side Rendering van de interactie?**
+
+> ???
+
+# Checkout Enhancement strategie(en) - 23/03/26
+
+**Welke enhancement strategie(en) zijn er, en welke heb je al toegepast in de deeltaak?**
+
+> ???
+
+**Welk UI component ga je komende woensdag bespreken? En welke volgende week woensdag?**
+
+> ???
+
+**Onderzoek uit je project drie CSS technieken waar je over twijfelt met CanIUse**
+
+> ???
+
+BRONNEN
+
+https://caniuse.com/
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports
+
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Feature_detection
+
+
+
+
+
 
 
 
