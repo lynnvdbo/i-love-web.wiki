@@ -42,13 +42,22 @@ ___________________________________________
 * [Gebruik binnen HTML zelf Progressive Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
 * [Polyfills](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Page_structures/Polyfills)
 
+![IMG_3069](https://github.com/user-attachments/assets/f02f0ba5-8026-48fa-9e4d-6c5b24e2d298)
+
+
 BRONNEN
 
 https://caniuse.com/
 
+https://web.dev/how-to-use-baseline
+
+https://web-platform-dx.github.io/web-features/
+
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports
 
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Feature_detection
+
+https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/browsers-en-feature-detection.md#interactive-functionality
 
 # Checkout - 30/03/26
 
