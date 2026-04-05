@@ -87,7 +87,40 @@ Welke UI component van de deeltaak ga je woensdag bespreken?
 * [prefers-reduced-date](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-data)
 * [inverted-colors](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/inverted-colors)
 
-### Verschil tussen  
+
+## Verschil @media (prefers-reduced-motion:no-preference)
+
+betekent -> "Voer deze animaties alleen uit als de gebruiker géén bezwaar heeft tegen beweging.”
+
+Dit is de standaardtoestand. Het betekent dat de gebruiker geen voorkeur heeft opgegeven voor verminderde beweging. De browser gaat er dan vanuit dat normale animaties en bewegingen geen problemen veroorzaken.
+
+<img width="571" height="225" alt="Image" src="https://github.com/user-attachments/assets/6ccebb8e-fe9e-458d-90f4-61675d61c767" />
+
+__________________________________________
+
+
+## En @media (prefers-reduced-motion: reduce)
+
+betekent -> “De gebruiker heeft aangegeven dat hij/zij minder beweging wil.”
+
+Deze mediaquery werkt als iemand op zijn apparaat heeft ingesteld dat hij minder beweging wil zien.
+Je kunt dit gebruiken om drukke animaties uit te zetten of te vervangen door rustigere overgangen.
+
+
+<img width="597" height="229" alt="Image" src="https://github.com/user-attachments/assets/0abfa008-0be8-4cda-a21e-877bf321f418" />
+
+__________________________________________
+
+https://css-tricks.com/almanac/rules/m/media/prefers-reduced-motion/
+
+Het is dus toegangelijker om -> @media (prefers-reduced-motion:no-preference) te gebruiken. Dit is namelijk toegankelijkheid by default. Je maakt iets dat in toegankelijk en gebruikelijk is voor iedereen, dus ook bijvoorbeeld mensen die  visuele problemen, motorische beperkingen of gevoeligheid voor beweging hebben.
+
+"Toegankelijkheid by default" (toegankelijkheid als standaard) betekent dat producten, diensten, websites en apps vanaf het begin van het ontwerpproces zo zijn ingericht dat ze voor iedereen, inclusief mensen met een beperking, bruikbaar zijn. Het is de proactieve benadering waarbij toegankelijkheid een basisvereiste is in plaats van een achteraf toegevoegde aanpassing.
+
+
+<img width="795" height="232" alt="Image" src="https://github.com/user-attachments/assets/4a8d3ad3-1ef6-4f1a-a9c2-5db7cf24fe52" />
+
+<img width="782" height="634" alt="Image" src="https://github.com/user-attachments/assets/68fbd1fe-aefd-46c2-85cf-590b4f5511b6" />
 
 ___________________________________________
 
