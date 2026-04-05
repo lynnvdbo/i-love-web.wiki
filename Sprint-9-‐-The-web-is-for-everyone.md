@@ -32,6 +32,16 @@ ___________________________________________
 
 > ???
 
+# Feature detection - Verschillende code strategieën 
+
+* [CSS Cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction)
+* [Feature detection in CSS: @supports](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports)
+* [Media Queries in CSS: @media](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media)
+* Feature detection in JS
+* Verberg UI waar je JS voor nodig hebt, en toon deze met JS
+* [Gebruik binnen HTML zelf Progressive Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+* [Polyfills](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Page_structures/Polyfills)
+
 BRONNEN
 
 https://caniuse.com/
