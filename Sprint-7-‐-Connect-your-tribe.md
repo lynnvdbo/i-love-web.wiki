@@ -129,6 +129,8 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 <img width="943" height="444" alt="Scherm­afbeelding 2026-04-05 om 12 56 18" src="https://github.com/user-attachments/assets/9b78e235-3084-4c38-b073-261f66f23f4a" />
 
+https://web.dev/articles/url-parts
+
 
 # Kill your darlings 13/02/26
 
