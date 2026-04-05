@@ -79,6 +79,8 @@ Welke UI component van de deeltaak ga je woensdag bespreken?
 * [prefers-reduced-date](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-data)
 * [inverted-colors](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/inverted-colors)
 
+### Verschil tussen  
+
 ___________________________________________
 
 
