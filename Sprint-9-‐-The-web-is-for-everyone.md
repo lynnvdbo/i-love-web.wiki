@@ -193,19 +193,25 @@ Ik weet wat concole.log doet maar vind het nog wel lastig wat je dan exact mot l
 
 > Geen idee wat control flow in Liquid is
 
-> https://github.com/lynnvdbo/connect-your-tribe-squad-page/blob/cf2e728bff4fbc0ec6ec21c8b12e769ed75285d0/views/bijnaam.liquid#L37-L49
+> if en for loops -> https://github.com/lynnvdbo/connect-your-tribe-squad-page/blob/cf2e728bff4fbc0ec6ec21c8b12e769ed75285d0/views/bijnaam.liquid#L37-L49
  
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript 😅🤓
 
 18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises 🤓
 
+> je kan geen await gebruiken zonder async 
+
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L115-L119
+
 19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS 🤓
 
-20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views 🥞
+20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views 🤓
 
 21. Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter 🤓
 
-22. Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code 🥞
+22. Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code 🤓
+
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L8-L43
 
 23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 🤓
 
