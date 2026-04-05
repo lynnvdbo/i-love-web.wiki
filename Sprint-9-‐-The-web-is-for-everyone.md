@@ -225,6 +225,41 @@ Ik weet wat concole.log doet maar vind het nog wel lastig wat je dan exact mot l
 
 25. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection 😅
 
+> 1. CSS Cascade
+
+> 2. Feature detection in CSS: @supports
+
+> 3. Media Queries in CSS: @media
+
+> 4. Feature detection in JS
+
+> 5. Verberg UI waar je JS voor nodig hebt, en toon deze met JS
+
+> 6. Gebruik binnen HTML zelf Progressive Enhancement
+
+> 7. Polyfills
+
+
+
+
+    
+
+       
+
+        
+
+        
+
+        
+
+       
+
+        
+
+
+
+
+
 
 
 
