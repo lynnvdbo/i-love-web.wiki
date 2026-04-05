@@ -44,6 +44,47 @@ array
 > request 
 > response
 
+### Voorbeeld JSON
+
+ `{`
+
+ `  "name": "Lynn",`
+
+ `  "opleiding": "Frontend Design and Development",`
+
+ `  "leerjaar": 1,`
+
+ `  "student": true,`
+
+ `  "vakken": ["HTML", "CSS", "JavaScript"],`
+
+ `  "project": null`
+
+ `}`
+
+
+### Alle termen uitgelegd
+
+`Object:` het hele blok tussen { }.
+
+`Keys:` "name", "opleiding", "leerjaar".
+
+`Values`: "Jasin", "Frontend Development", 1.
+
+`String:` "Jasin" en "Frontend Development".
+
+`Number:` 1.
+
+`Boolean:` true.
+
+`Array:` ["HTML", "CSS", "JavaScript"].
+
+`Null:` null.
+
+
+
+
+
 
 # Checkout routing, request, response - 09/03/26
 
