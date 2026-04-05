@@ -51,13 +51,9 @@ array
 
 > Een URL moet net al te lang zijn en gewoon simpel, zodat iedereen het duidelijk kan lezen en dus geen gekke tekens ertussen.
 
-**Wat heeft het driestappenplan te maken met server-side rendering en callbacks?**
-
-> ?/?/??/
-
 **Welke van de drie manieren van routes aanmaken heb je al gebruikt?**
 
-> ?/?/??/
+> Ik heb de app.get al gebruikt
 
 **Wat zou je in jouw project nog anders dan HTML als response kunnen sturen?**
 
@@ -65,11 +61,11 @@ array
 
 **Wat moet een goede 404 pagina volgens jou bevatten?**
 
-> ?/?/??/
+> Duidelijkheid voor de gebruiker, zodat hij weet wat er gaande is op de website en de pagina niet bestaat. Ook handig om een knop  te hebben waar je dan terug kan gaan naar waar je vandaan kwam.
 
 **Welke bron ga je raadplegen om meer over regular expressions te leren?**
 
-> ?/?/??/
+> Mdn is altijd wel een handige en goede bron
 
 
 # Checkout routing, request, response - 11/03/26
