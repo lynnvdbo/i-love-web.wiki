@@ -40,6 +40,15 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports
 
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Feature_detection
 
+# Checkout - 30/03/26
+
+Welke user preference media features ga jij toepassen in jouw project?
+
+> Ik wil de prefers-reduced-motion toepassen in mijn project
+
+Welke UI component van de deeltaak ga je woensdag bespreken?
+
+> De switch control wil ik aankomende woenadag gaan bespreken
 
 # User preference media features - Level 5
 
@@ -50,16 +59,6 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testin
 * [prefers-color=scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
 * [prefers-reduced-date](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-data)
 * [inverted-colors](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/inverted-colors)
-
-# Checkout - 30/03/26
-
-Welke user preference media features ga jij toepassen in jouw project?
-
-> Ik wil de prefers-reduced-motion toepassen in mijn project
-
-Welke UI component van de deeltaak ga je woensdag bespreken?
-
-> De switch control wil ik aankomende woenadag gaan bespreken
 
 ___________________________________________
 
