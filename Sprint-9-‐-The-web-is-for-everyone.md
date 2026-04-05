@@ -187,13 +187,15 @@ Ik weet wat concole.log doet maar vind het nog wel lastig wat je dan exact mot l
 
 > https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/views/artikel.liquid#L46
 
+> bron https://liquidjs.com/filters/overview.html
+
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter 🤓
 
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view 😅🤓
 
 > Geen idee wat control flow in Liquid is
 
-> if en for loops -> https://github.com/lynnvdbo/connect-your-tribe-squad-page/blob/cf2e728bff4fbc0ec6ec21c8b12e769ed75285d0/views/bijnaam.liquid#L37-L49
+> if en for loops https://github.com/lynnvdbo/connect-your-tribe-squad-page/blob/cf2e728bff4fbc0ec6ec21c8b12e769ed75285d0/views/bijnaam.liquid#L37-L49
  
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript 😅🤓
 
@@ -205,7 +207,11 @@ Ik weet wat concole.log doet maar vind het nog wel lastig wat je dan exact mot l
 
 19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS 😅
 
+> client-side js wordt uitgevoerd in de webbrowser van de gebruiker en server-side js wordt op de server (Node.js) uitgevoerd
+
 20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views 😅
+
+> https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L154-L179
 
 21. Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter 😅
 
@@ -213,11 +219,13 @@ Ik weet wat concole.log doet maar vind het nog wel lastig wat je dan exact mot l
 
 > https://github.com/lynnvdbo/the-web-is-for-everyone-interactive-functionality/blob/1bc8e087cb1b4c2da7edc7a983ce6649d9c41d8f/server.js#L8-L43
 
-23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 🤓
+23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 😅
 
 24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen 😅
 
 25. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection 😅
+
+
 
 
 
