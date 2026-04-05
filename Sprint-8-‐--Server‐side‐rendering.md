@@ -55,10 +55,6 @@ array
 
 > Ik heb de app.get al gebruikt
 
-**Wat zou je in jouw project nog anders dan HTML als response kunnen sturen?**
-
-> ?/?/??/
-
 **Wat moet een goede 404 pagina volgens jou bevatten?**
 
 > Duidelijkheid voor de gebruiker, zodat hij weet wat er gaande is op de website en de pagina niet bestaat. Ook handig om een knop  te hebben waar je dan terug kan gaan naar waar je vandaan kwam.
@@ -67,14 +63,15 @@ array
 
 > Mdn is altijd wel een handige en goede bron
 
-
 # Checkout routing, request, response - 11/03/26
 
-Welke notatie gebruik jij om data op te halen uit Directus?
+**Hoeveel experimenten met query parameters heb je gedaan?**
 
-Hoeveel experimenten met query parameters heb je gedaan?
+> Ik heb tot nu toe nog geen query parameters gebruikt, maar dit is wel handig zodra ik wil gaan filteren
 
-Hoeveel Liquid filters heb je al geprobeerd?
+**Hoeveel Liquid filters heb je al geprobeerd?**
+
+> Ik heb de `upcase` filter al geprobeerd. Dit zorgt ervoor dat de tekst in HOOFDLETTERS komt te staan
 
 
 # [Data filteren en template filters](https://github.com/fdnd-task/server-side-rendering-server-side-website/blob/main/docs/data-filtering-en-template-filters.md) - 11/03/26
