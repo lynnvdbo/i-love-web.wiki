@@ -126,6 +126,10 @@ https://directus.io/docs/guides/connect/query-parameters#search
 
 > URLS die heel lang zijn en onduidelijk -> /squad?id=13&ref=abc&session=092
 
+
+<img width="943" height="444" alt="Scherm­afbeelding 2026-04-05 om 12 56 18" src="https://github.com/user-attachments/assets/9b78e235-3084-4c38-b073-261f66f23f4a" />
+
+
 # Kill your darlings 13/02/26
 
 **Wat heb je geleerd tijdens deze code review? Het kan zowel door code van iemand anders die jij hebt gereviewd of door de feedback die je hebt ontvangen**
