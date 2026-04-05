@@ -77,7 +77,7 @@ Welke UI component van de deeltaak ga je woensdag bespreken?
 
 > De switch control wil ik aankomende woenadag gaan bespreken
 
-# User preference media features - Level 5
+# [User preference media features - Level 5](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/user-preferences.md#user-preference-media-features)
 
 * [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion)
 * [prefers-reduced-transparancy](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-transparency)
