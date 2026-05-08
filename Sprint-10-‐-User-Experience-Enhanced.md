@@ -103,7 +103,7 @@
  
 16. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 🫣 
 
-17. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 😅
+17. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 🫣
 
 18. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf 🫣
 
@@ -111,15 +111,15 @@
 
 20. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren 😅
 
-21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen  
+21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen 🫣 
 
 22. Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren 
  
-23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 
+23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 🫣
  
-24. Ik kan scroll-driven animations inzetten om de UI beter te maken 
+24. Ik kan scroll-driven animations inzetten om de UI beter te maken 🫣😅
  
-25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 
+25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😅
 
 
 
