@@ -81,7 +81,7 @@
 
 > ???
 
-6. Ik snap wat de async en await keywords doen in JavaScript code 😅🤓
+6. Ik snap wat de async en await keywords doen in JavaScript code 🤓
 
 7. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON 🫣 
 
@@ -117,7 +117,7 @@
  
 23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 🫣
  
-24. Ik kan scroll-driven animations inzetten om de UI beter te maken 🫣😅
+24. Ik kan scroll-driven animations inzetten om de UI beter te maken 😅
  
 25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😅
 
