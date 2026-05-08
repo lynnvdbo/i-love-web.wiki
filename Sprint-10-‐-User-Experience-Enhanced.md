@@ -54,3 +54,8 @@
 **Waarvoor gebruik je Ease-out animations voor Perceived Performance?**
 > ???
 
+# Girlsday - 14/04/26
+
+**Wat zijn Assets optimizations en noem een voorbeeld, voorbeelden?**
+> ???
+
