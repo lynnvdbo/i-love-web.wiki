@@ -59,7 +59,9 @@
 **Wat zijn Assets optimizations en noem een voorbeeld, voorbeelden?**
 > ???
 
-# Vragenlijst
+# Vragenlijst zelftest 09-05-26
+
+<img width="555" height="333" alt="Scherm­afbeelding 2026-05-08 om 09 42 33" src="https://github.com/user-attachments/assets/ef5f85a6-abbc-44a6-b3bf-026d9c5a7e3b" />
 
 1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten  
 2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen  
