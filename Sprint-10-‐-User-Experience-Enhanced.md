@@ -56,8 +56,9 @@
 
 # Girlsday - 14/04/26 
 
-**???>....?**
-> .....
+**Op dinsdag 14 was er een Girlsday waarbij ik geholpen heb met twee medestudenten. We zaten in een vergaderruimte met 5 laptops. Er kwamen telkens groepjes van 4/5 meiden langs van een middelbare school om een kijkje te nemen van de opleiding. Op de laptops had je een codepen waarbij ze hun eigen visitekaartje konden designen**
+
+<img width="1208" height="875" alt="Scherm­afbeelding 2026-05-11 om 16 19 53" src="https://github.com/user-attachments/assets/952511b4-c4c3-47b1-8467-7de47346f8c3" />
 
 # Vragenlijst zelftest 09-05-26 🫣😅🤓🍦
 
@@ -67,19 +68,13 @@
 
 2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 😅
 
-> ???
-
 3. Ik kan GET en POST routes aanmaken en request parameters gebruiken 🤓
 
 > Ik kan dit wel alleen ik niet uit mijn hoofd
 
 4. Ik kan server-side JSON data fetchen uit een REST API 😅
 
-> ???
-
 5. Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters 😅
-
-> ???
 
 6. Ik snap wat de async en await keywords doen in JavaScript code 🤓
 
