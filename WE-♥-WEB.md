@@ -260,6 +260,22 @@ Een [LLM](https://www.sap.com/netherlands/resources/what-is-large-language-model
 
 Jij bent getraind op wat jij hebt gemaakt.
 
+# Joes Koppers 22-05-26
+
+[`USE.media`](https://use.media/)
+
+Since 1999 I’ve been designing & developing user interfaces and experiences.
+
+dynamiek interessant en durf dingen te proberen
+
+
+
+
+
+
+
+
+
 
 
 
