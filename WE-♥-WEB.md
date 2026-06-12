@@ -306,11 +306,21 @@ zodat je bouwt wat werk niet wast je hoopt wat werkt
 jij bent niet de gebruiker! jij denkt anders dan de doelgroep
 annames kosten later tijd en veel geld
 
-waarom skippen we dan?
+**Waarom skippen we dan?**
 respondenten vinden is moeilijk
 kosten: 6deelenemer al gauw 7000-8000 euro
 tijdorvens klusje
 resultaat: teams skippen en het betalen daar later de prijs voor
+
+Synthetic user 
+iemnad namaen met ai en daar de vragen aan stellen
+is altijd _** aanvullend**_
+
+Hoe werkt het?
+1. Gespeciliaseer tools
+2. Algemene ai tools
+
+
 
 
 
