@@ -272,6 +272,52 @@ dynamiek interessant en durf dingen te proberen
 
 [100prcnt](https://100prcnt.film/) website - layout flexbox
 
+# Laura & Marcel 12-06-26
+
+[`Bikkelhart`](https://www.bikkelhart.com/)
+
+Laura
+UX Designer
+
+Marcel
+Lead designer & UX Reseach
+
+Bestaat sinds 01-01-2009
+
+* internet bureaau 
+* part of conclusion
+* design en optimalisatie
+* bezig toepassen van ai
+
+**Diensten voorbeelden**
+* brand strategy
+* UX reseacrh design
+* visual & motion design
+* photo en video
+
+**Kern **
+geloven emotionele en rationele snaar van gebruiker weten te raken
+
+**User reseacrh**
+interview enquêtes liefst usability test of gwn kijken wat mensen doen
+zodat je bouwt wat werk niet wast je hoopt wat werkt
+
+**Waarom belangrijk?**
+jij bent niet de gebruiker! jij denkt anders dan de doelgroep
+annames kosten later tijd en veel geld
+
+waarom skippen we dan?
+respondenten vinden is moeilijk
+kosten: 6deelenemer al gauw 7000-8000 euro
+tijdorvens klusje
+resultaat: teams skippen en het betalen daar later de prijs voor
+
+
+
+
+
+
+
 
 
 
