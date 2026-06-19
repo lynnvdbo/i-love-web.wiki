@@ -35,6 +35,7 @@
 15. Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 🫣
  
 16. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 🍦
+> https://github.com/GijsNagtegaal/pleasurable-ui/pulls?q=is%3Apr+is%3Aclosed
 
 17. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 🤓
 
