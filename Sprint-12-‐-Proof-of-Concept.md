@@ -25,6 +25,7 @@
 10. Ik kan verschillende manieren van responsive images uitleggen en toepassen 🤓
 
 11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen 🍦
+> https://github.com/lynnvdbo/proof-of-concept/issues/19
   
 12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement 🤓
 
