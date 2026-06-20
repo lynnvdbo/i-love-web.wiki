@@ -42,6 +42,7 @@
 18. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf 🤓
 
 19. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen 🤓🍦
+https://github.com/lynnvdbo/user-experience-enhanced-website/issues/20
 
 20. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren 🍦
 
@@ -54,3 +55,5 @@
 24. Ik kan scroll-driven animations inzetten om de UI beter te maken 🤓
  
 25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 🍦
+> https://github.com/lynnvdbo/proof-of-concept/blob/3ff79cb0c9a1d19b84742454b7bb6810cc7e5edc/public/scripts/client.js#L28-L36
+> https://github.com/GijsNagtegaal/pleasurable-ui/blob/60c6a5d95799cd1cf0916f5172c02d77cdcc5edd/public/assets/styles/partials.css#L401-L416
