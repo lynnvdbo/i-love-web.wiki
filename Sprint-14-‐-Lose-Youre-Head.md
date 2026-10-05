@@ -82,5 +82,7 @@ https://www.cssfontstack.com/
 
 https://typographyprincipes.obys.agency/alignments/
 
+https://accessibility.build/wcag/1-4-12
+
 
 
