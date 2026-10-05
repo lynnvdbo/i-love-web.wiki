@@ -76,6 +76,7 @@
 
 ### Maandag 05-10-26 Typografie in Web Design
 https://typescale.com/
+
 https://www.cssfontstack.com/
 
 
