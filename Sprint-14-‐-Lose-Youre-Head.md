@@ -69,3 +69,13 @@
 32. Ik kan een project professioneel opleveren, inclusief documentatie voor overdracht (quality assurance/handover). 🫣
 
 33. Ik kan een project live zetten via een hostingdienst (zoals Netlify) en begrijp de basis van DNS. 😅🤓
+
+
+
+# Linkjes
+
+## Maandag 05-10-26 Typografie in Web Design
+https://typescale.com/
+
+
+
