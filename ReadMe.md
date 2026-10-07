@@ -14,7 +14,7 @@ Live link: https://nebulaxplorer.dev.fdnd.nl/
 
 * [Installation](https://github.com/fdnd-agency/toolgankelijk#installatie)
 
-* [Bronnen](https://github.com/fdnd-agency/toolgankelijk#bronnen)
+* [Sources](https://github.com/fdnd-agency/toolgankelijk#bronnen)
 
 * [Licenses](https://github.com/fdnd-agency/toolgankelijk#licentie)
 
@@ -30,6 +30,9 @@ in GitHub Desktop, then navigate to `Open the repository in your external editor
 3. In the terminal, install npm packages by typing `npm install`.
 4. Maak een `.env` bestand aan in de root van het project en vul de benodigde variabelen in (zie `example.env` voor de juiste namen en structuur)
 5. Run the localhost by typing `npm run dev`
+
+## Sources
+
 
 ## Licenses
 
