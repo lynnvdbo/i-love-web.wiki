@@ -24,6 +24,8 @@ The NEBULA Xplorer website was given to us as a project from SRON, the Space Res
 
 ## Design Rationale
 
+[Figma design](https://www.figma.com/design/M53PWSrlpDMBdyIPRFLTOL/NebulaXPlorer?node-id=72-165&p=f&t=NNfoaI02EaTsWmGi-0)
+
 ## Kenmerken
 
 ## Datamodel
