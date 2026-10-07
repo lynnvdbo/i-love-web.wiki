@@ -34,8 +34,7 @@ The NEBULA Xplorer website was given to us as a project from SRON, the Space Res
 2. Open the repository:
 in GitHub Desktop, then navigate to `Open the repository in your external editor`
 3. In the terminal, install npm packages by typing `npm install`.
-4. Maak een `.env` bestand aan in de root van het project en vul de benodigde variabelen in (zie `example.env` voor de juiste namen en structuur)
-5. Run the localhost by typing `npm run dev`
+4. Run the localhost by typing `npm run dev`
 
 ## Sources
 
