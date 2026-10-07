@@ -35,7 +35,8 @@ in GitHub Desktop, then navigate to `Open the repository in your external editor
 
 * [SvelteKit tutorial](https://learn.svelte.dev/tutorial/introducing-sveltekit)
 * [SRON website](https://www.sron.nl/)
-
+* [CONTRIBUTING.md](https://github.com/fdnd-agency/nebulaxplorer/blob/dev/CONTRIBUTTING.md)
+* [FDND code conventies](https://docs.fdnd.nl/conventies.html#code-conventies)
 
 ## Licenses
 
