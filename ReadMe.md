@@ -33,6 +33,9 @@ in GitHub Desktop, then navigate to `Open the repository in your external editor
 
 ## Sources
 
+* [SvelteKit tutorial](https://learn.svelte.dev/tutorial/introducing-sveltekit)
+* [SRON website](https://www.sron.nl/)
+
 
 ## Licenses
 
