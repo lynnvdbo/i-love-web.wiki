@@ -341,11 +341,12 @@ Cyd schrijft ook blogs, zo leer je de stof beter kennen het het is intressant vo
 Leuk feitje dat ze elk jaar haar portfolio opnieuw maakt.
 
 Andere intressante bronnen die langskwamen
-* `matter.js`
+* [`Matter.js`](https://medium.com/@codenova/an-introduction-to-matter-js-f91f3ec871a9)
 * [Rive](https://rive.app/) voor svg animaties
 
 
 Hoe zorg je er voor om niet te veel animaties gebruik op je website waardoor het een te drukke/chaotische website is?
+
 Je kan kijken naar motion taal en elke animatie heeft dezelfde instelling en het ligt ook aan wat voor website het is en je kan ook juist dezelfde animatie terug laten komen
 
 
