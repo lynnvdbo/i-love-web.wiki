@@ -343,6 +343,7 @@ Leuk feitje dat ze elk jaar haar portfolio opnieuw maakt.
 Andere intressante bronnen die langskwamen
 * [`Matter.js`](https://medium.com/@codenova/an-introduction-to-matter-js-f91f3ec871a9)
 * [`Rive`](https://rive.app/) voor svg animaties
+* [`Random css`](https://css-tricks.com/almanac/functions/r/random/) 
 
 
 Hoe zorg je er voor om niet te veel animaties gebruik op je website waardoor het een te drukke/chaotische website is?
