@@ -320,6 +320,19 @@ Hoe werkt het?
 1. Gespeciliaseer tools
 2. Algemene ai tools
 
+# Cyd Stumpel S 20-11-26
+
+Creative developer
+https://cydstumpel.nl/archive/
+
+Je kan je website met animaties leuker maken en je kan de animaties ook gebruiken om een verhaal te vertellen.
+
+Tip: Niet gelijk freelancer worden direct na je opleiding. Beter om eerst bij een agency te werken, zo leer je de softskills zoals offertes aanmaken en tijd inschatten. Daarnaast kan je ook netwerken.
+
+
+
+
+
 
 
 
