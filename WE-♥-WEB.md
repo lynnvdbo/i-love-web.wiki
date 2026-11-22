@@ -320,7 +320,7 @@ Hoe werkt het?
 1. Gespeciliaseer tools
 2. Algemene ai tools
 
-# Cyd Stumpel S 20-11-26
+# Cyd Stumpel 20-11-26
 
 Creative developer
 https://cydstumpel.nl/archive/
@@ -328,6 +328,29 @@ https://cydstumpel.nl/archive/
 Je kan je website met animaties leuker maken en je kan de animaties ook gebruiken om een verhaal te vertellen.
 
 Tip: Niet gelijk freelancer worden direct na je opleiding. Beter om eerst bij een agency te werken, zo leer je de softskills zoals offertes aanmaken en tijd inschatten. Daarnaast kan je ook netwerken.
+
+Ho en waar inspiratie op doen?
+Screenshots van andere websites, posters, flyers zoals
+
+* [Awwwards](https://www.awwwards.com/) 
+* [Pinterest](https://nl.pinterest.com/business/hub/)
+* [Dribbble](https://dribbble.com/shots/popular/web-design)
+
+Cyd schrijft ook blogs, zo leer je de stof beter kennen het het is intressant voor andere mensen https://cydstumpel.nl/blogs/
+
+Leuk feitje dat ze elk jaar haar portfolio opnieuw maakt.
+
+Andere intressante bronnen die langskwamen
+* `matter.js`
+* [Rive](https://rive.app/) voor svg animaties
+
+
+Hoe zorg je er voor om niet te veel animaties gebruik op je website waardoor het een te drukke/chaotische website is?
+Je kan kijken naar motion taal en elke animatie heeft dezelfde instelling en het ligt ook aan wat voor website het is en je kan ook juist dezelfde animatie terug laten komen
+
+
+
+
 
 
 
